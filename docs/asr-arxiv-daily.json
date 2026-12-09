@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-11-29T20:09:47+00:00",
+  "last_fetched": "2026-12-09T10:29:06+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -6474,6 +6474,831 @@
         "code_url": "https://github.com/kdrkdrkdr/umai",
         "code_source": "github_search",
         "code_checked_at": "2026-11-26T21:09:34+00:00"
+      },
+      "2612.12935": {
+        "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+        "authors": [
+          "Christopher Witzl",
+          "Tobias Bocklet",
+          "Korbinian Riedhammer"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12935",
+        "pdf_url": "https://arxiv.org/pdf/2612.12935",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:07+00:00"
+      },
+      "2612.12748": {
+        "title": "Beyond Intelligibility: Minute-Long Lip-to-Speech",
+        "authors": [
+          "Hayata Yuasa",
+          "Hiroki Nishizawa",
+          "Hirokatsu Kataoka",
+          "Shigeo Morishima"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12748",
+        "pdf_url": "https://arxiv.org/pdf/2612.12748",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:09+00:00"
+      },
+      "2612.12745": {
+        "title": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
+        "authors": [
+          "Haoshen Wang",
+          "Shuai Wang",
+          "Nizhuan Wang",
+          "Wai Ting Siok"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12745",
+        "pdf_url": "https://arxiv.org/pdf/2612.12745",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:11+00:00"
+      },
+      "2612.12673": {
+        "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
+        "authors": [
+          "Donghang Wu",
+          "Yizhou Peng",
+          "Aulia Adila",
+          "Kunat Pipatanakul",
+          "Anocha Sutaveephamochanon",
+          "Yixian Tan",
+          "Jonathan Heng",
+          "Eng-Siong Chng"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12673",
+        "pdf_url": "https://arxiv.org/pdf/2612.12673",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:13+00:00"
+      },
+      "2612.12661": {
+        "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
+        "authors": [
+          "Taichi Nishimura",
+          "Murugan Rajenthiran",
+          "Clarence Dsouza",
+          "Amay Trivedi",
+          "Shota Nakada",
+          "Jihun Choi"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12661",
+        "pdf_url": "https://arxiv.org/pdf/2612.12661",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:15+00:00"
+      },
+      "2612.12657": {
+        "title": "Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall",
+        "authors": [
+          "Qiyang Sun",
+          "Bang Zeng",
+          "Yupei Li",
+          "Jiabin Xue",
+          "Hao Yang",
+          "Yannan Wang",
+          "Björn W. Schuller"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12657",
+        "pdf_url": "https://arxiv.org/pdf/2612.12657",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:17+00:00"
+      },
+      "2612.12426": {
+        "title": "Does Bias Jump at the Modality Boundary in LLM-based ASR?",
+        "authors": [
+          "Bo Su",
+          "Ziyao Chen",
+          "Ruiyang Xu",
+          "Shimeng Dai",
+          "Xinyu Qiu",
+          "Chuhong Xu",
+          "Zhe-chen Guo"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.12426",
+        "pdf_url": "https://arxiv.org/pdf/2612.12426",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:19+00:00"
+      },
+      "2612.11193": {
+        "title": "Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks",
+        "authors": [
+          "Tomoki Tanaka",
+          "Natsuki Yoshino",
+          "Kohei Yatabe",
+          "Tomohiko Nakamura"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.11193",
+        "pdf_url": "https://arxiv.org/pdf/2612.11193",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:21+00:00"
+      },
+      "2612.10604": {
+        "title": "Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs",
+        "authors": [
+          "Chung Tran",
+          "Bagus Tris Atmaja",
+          "Sakriani Sakti"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10604",
+        "pdf_url": "https://arxiv.org/pdf/2612.10604",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-09T10:29:24+00:00"
+      },
+      "2612.10578": {
+        "title": "Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR",
+        "authors": [
+          "Wei-Jun Mao",
+          "Kuan-Tang Huang",
+          "Tien-Hong Lo",
+          "Yung-Chang Hsu",
+          "Berlin Chen"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10578",
+        "pdf_url": "https://arxiv.org/pdf/2612.10578",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-09T10:29:26+00:00"
+      },
+      "2612.10498": {
+        "title": "Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation",
+        "authors": [
+          "Hong Han",
+          "Bo-Lin Zhang",
+          "Xin Luo",
+          "Bingheng Yan",
+          "Guanquan Xu",
+          "Jianxun Jiang",
+          "Xin-Shun Xu"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10498",
+        "pdf_url": "https://arxiv.org/pdf/2612.10498",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.10316": {
+        "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+        "authors": [
+          "Jia-Kai Dong",
+          "Zhao Xu",
+          "Tong Xie",
+          "Neiv Gupta",
+          "Cho-Jui Hsieh",
+          "Hung-yi Lee"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10316",
+        "pdf_url": "https://arxiv.org/pdf/2612.10316",
+        "code_url": "https://github.com/snooow1029/cloak",
+        "code_source": "paper"
+      },
+      "2612.10157": {
+        "title": "Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition",
+        "authors": [
+          "Ben Wooding",
+          "Taylor T. Johnson"
+        ],
+        "published": "2026-12-07",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.10157",
+        "pdf_url": "https://arxiv.org/pdf/2612.10157",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.09175": {
+        "title": "Mocktail2Vec: Speech Pretraining Without Isolated Sources",
+        "authors": [
+          "Yazan Othman",
+          "Yuval Sieradzki",
+          "Assaf Schuster"
+        ],
+        "published": "2026-12-05",
+        "updated": "2026-12-05",
+        "url": "https://arxiv.org/abs/2612.09175",
+        "pdf_url": "https://arxiv.org/pdf/2612.09175",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.08475": {
+        "title": "Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving",
+        "authors": [
+          "Sezgin Saygili",
+          "Emre Kaplaner",
+          "Oncel Ozgul",
+          "Fikri San Koktas"
+        ],
+        "published": "2026-12-05",
+        "updated": "2026-12-05",
+        "url": "https://arxiv.org/abs/2612.08475",
+        "pdf_url": "https://arxiv.org/pdf/2612.08475",
+        "code_url": "https://github.com/0daycloud/spero-1",
+        "code_source": "paper"
+      },
+      "2612.08323": {
+        "title": "Speech-to-Text Translation for Swahili",
+        "authors": [
+          "Xinyi Vicky Xiang",
+          "Tianran Liu",
+          "Yige Chen"
+        ],
+        "published": "2026-12-04",
+        "updated": "2026-12-04",
+        "url": "https://arxiv.org/abs/2612.08323",
+        "pdf_url": "https://arxiv.org/pdf/2612.08323",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.08287": {
+        "title": "Saidzoda-Tajik-MarbleNet-VAD: A Voice Activity Detector with 89.2K Parameters for Tajik Read Speech",
+        "authors": [
+          "Tohir Saidzoda",
+          "Madina Abdusalomzoda",
+          "Abubakr Abdullozoda",
+          "Amin Jalilov",
+          "Jonibek Kishvarov",
+          "Rahmonali Sharopov",
+          "Mariyamkhon Shodyeva"
+        ],
+        "published": "2026-12-04",
+        "updated": "2026-12-04",
+        "url": "https://arxiv.org/abs/2612.08287",
+        "pdf_url": "https://arxiv.org/pdf/2612.08287",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.07640": {
+        "title": "The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption",
+        "authors": [
+          "Tu Vo",
+          "Sheir A. Zaheer",
+          "Chan Y. Park"
+        ],
+        "published": "2026-12-04",
+        "updated": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.07640",
+        "pdf_url": "https://arxiv.org/pdf/2612.07640",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.07208": {
+        "title": "Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis",
+        "authors": [
+          "Henry Grafé",
+          "Vipul Arora",
+          "Hugo Van hamme"
+        ],
+        "published": "2026-12-04",
+        "updated": "2026-12-04",
+        "url": "https://arxiv.org/abs/2612.07208",
+        "pdf_url": "https://arxiv.org/pdf/2612.07208",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.06464": {
+        "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+        "authors": [
+          "Mehrdad Naderi",
+          "Mohammadreza Molavi",
+          "Mohammadsadegh Safari",
+          "Hossein Zeinali"
+        ],
+        "published": "2026-12-03",
+        "updated": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.06464",
+        "pdf_url": "https://arxiv.org/pdf/2612.06464",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.05293": {
+        "title": "Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning",
+        "authors": [
+          "Xu Li",
+          "Yanglin Zhang",
+          "Mingdong Yu",
+          "Zhizheng Wu"
+        ],
+        "published": "2026-12-03",
+        "updated": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.05293",
+        "pdf_url": "https://arxiv.org/pdf/2612.05293",
+        "code_url": "https://github.com/AmphionTeam/Listen-Then-Resynthesize",
+        "code_source": "paper"
+      },
+      "2612.05245": {
+        "title": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training",
+        "authors": [
+          "Khanh Le",
+          "Kiet Anh Hoang",
+          "Bao Nguyen",
+          "Duy Vo",
+          "Dung Vo",
+          "Thai Tran",
+          "Edward Nguyen",
+          "Danh Vo",
+          "Vu Le",
+          "Mai Nguyen",
+          "Khoa D. Doan"
+        ],
+        "published": "2026-12-03",
+        "updated": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.05245",
+        "pdf_url": "https://arxiv.org/pdf/2612.05245",
+        "code_url": "https://github.com/khanld/text-stream-refinement",
+        "code_source": "paper"
+      },
+      "2612.05198": {
+        "title": "Paxa PoopeyASR: A Syllable-Rate Speech Recognizer for Thai and English",
+        "authors": [
+          "Pakorn Nathong",
+          "Phatrasek Jirabovonvisut",
+          "Chompakorn Chaksangchaichot"
+        ],
+        "published": "2026-12-03",
+        "updated": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.05198",
+        "pdf_url": "https://arxiv.org/pdf/2612.05198",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.05123": {
+        "title": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
+        "authors": [
+          "Chang Liu",
+          "Yuan-Jie Dong",
+          "Rui Song",
+          "Ya-Jun Hu",
+          "Lei Sun",
+          "Jian-Qing Gao"
+        ],
+        "published": "2026-12-03",
+        "updated": "2026-12-03",
+        "url": "https://arxiv.org/abs/2612.05123",
+        "pdf_url": "https://arxiv.org/pdf/2612.05123",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.04743": {
+        "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+        "authors": [
+          "Fréjus A. A. Laleye",
+          "Izzoudine M. L. Yahaya",
+          "Gaëlle P. Gangbe",
+          "Imane A. Adeoti",
+          "Fabroni B. Yoclounon",
+          "Jean-Eudes D. Awanvoeke",
+          "Kevin Degila",
+          "Ferdinand Sodokin",
+          "Anziz A. Adehan",
+          "Mathieu Soglonou",
+          "Marc-André Loko",
+          "Mahuna Akplogan"
+        ],
+        "published": "2026-12-02",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.04743",
+        "pdf_url": "https://arxiv.org/pdf/2612.04743",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.03953": {
+        "title": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
+        "authors": [
+          "Antigoni Klimi",
+          "Dimitrios Damianos",
+          "Stavros Bompolas",
+          "Vivian Stamou",
+          "Stella Markantonatou",
+          "Vassilis Katsouros",
+          "Georgios Paraskevopoulos"
+        ],
+        "published": "2026-12-02",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.03953",
+        "pdf_url": "https://arxiv.org/pdf/2612.03953",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.03742": {
+        "title": "Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition",
+        "authors": [
+          "Yun Chen",
+          "Taihui Wang",
+          "Ziyu Zhang",
+          "Jinzheng Zhao",
+          "Arshdeep Singh",
+          "Rilin Chen",
+          "Philip J. B. Jackson",
+          "Mark D. Plumbley"
+        ],
+        "published": "2026-12-02",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.03742",
+        "pdf_url": "https://arxiv.org/pdf/2612.03742",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.03605": {
+        "title": "Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models",
+        "authors": [
+          "Akshata"
+        ],
+        "published": "2026-12-02",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.03605",
+        "pdf_url": "https://arxiv.org/pdf/2612.03605",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.03556": {
+        "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
+        "authors": [
+          "Sanjid Hasan",
+          "Zaina Rahman",
+          "Suhita Islam Aurthi",
+          "Md Rashaduzzaman Rakib",
+          "Sadia Jahan Turabe",
+          "Md. Wasif Rahman"
+        ],
+        "published": "2026-12-02",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.03556",
+        "pdf_url": "https://arxiv.org/pdf/2612.03556",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.02114": {
+        "title": "Tiny Malaysian Speech-to-Text",
+        "authors": [
+          "Husein Zolkepli"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.02114",
+        "pdf_url": "https://arxiv.org/pdf/2612.02114",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.02017": {
+        "title": "Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering",
+        "authors": [
+          "Qixu Chen",
+          "Satoshi Nakamura"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.02017",
+        "pdf_url": "https://arxiv.org/pdf/2612.02017",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.01891": {
+        "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+        "authors": [
+          "Tianchi Liu",
+          "Nicholas Moratelli",
+          "Mohammadreza Zolfaghari",
+          "Khurram Azeem Hashmi",
+          "Rishabh Jain",
+          "Louis Lu",
+          "Chang Dae Park",
+          "Pengfei Wei",
+          "Amril Nazir"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-05",
+        "url": "https://arxiv.org/abs/2612.01891",
+        "pdf_url": "https://arxiv.org/pdf/2612.01891",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.01575": {
+        "title": "Xing-Audio4.0-ASR Technical Report",
+        "authors": [
+          "Bing Ma",
+          "Boqing Liu",
+          "Changhao Shan",
+          "Chao Wang",
+          "Guangmin Xia",
+          "Hang Lv",
+          "Hongjie Chen",
+          "Hui Zhang",
+          "Jian Kang",
+          "Jie Li",
+          "Jing Zhou",
+          "Kelan Kuang",
+          "Mengjie Du",
+          "Miao Liu",
+          "Pengyu Xu",
+          "Qihan Hu",
+          "Qing Wang",
+          "Wenxin Duo",
+          "Xuechao Zhu",
+          "Yan Yang",
+          "Yanbing Yang",
+          "Yi Liu",
+          "Yiming Zhou",
+          "Yongxiang Li",
+          "Yu Chen",
+          "Zhongjiang He"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.01575",
+        "pdf_url": "https://arxiv.org/pdf/2612.01575",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.01480": {
+        "title": "DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing",
+        "authors": [
+          "Jinming Zhang",
+          "Haoyang Li",
+          "Wei Rao",
+          "Eng Siong Chng",
+          "Haizhou Li"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-02",
+        "url": "https://arxiv.org/abs/2612.01480",
+        "pdf_url": "https://arxiv.org/pdf/2612.01480",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.00912": {
+        "title": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
+        "authors": [
+          "Jeremy H. M. Wong",
+          "Muhammad Huzaifah"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.00912",
+        "pdf_url": "https://arxiv.org/pdf/2612.00912",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.00837": {
+        "title": "Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition",
+        "authors": [
+          "Jian Zhu",
+          "Jun Sun",
+          "LinYao Yang",
+          "Lei Liu",
+          "Chang Tang",
+          "Li-Rong Dai"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.00837",
+        "pdf_url": "https://arxiv.org/pdf/2612.00837",
+        "code_url": null,
+        "code_source": null
+      },
+      "2612.00675": {
+        "title": "Convolutional Dynamic Rotary Positional Encoding",
+        "authors": [
+          "Euijin Hong",
+          "Meng-Chun Zhang"
+        ],
+        "published": "2026-12-01",
+        "updated": "2026-12-01",
+        "url": "https://arxiv.org/abs/2612.00675",
+        "pdf_url": "https://arxiv.org/pdf/2612.00675",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.41510": {
+        "title": "When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR",
+        "authors": [
+          "Shun Cheung",
+          "Victor Lam",
+          "Xihui Wu"
+        ],
+        "published": "2026-11-30",
+        "updated": "2026-11-30",
+        "url": "https://arxiv.org/abs/2611.41510",
+        "pdf_url": "https://arxiv.org/pdf/2611.41510",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.41260": {
+        "title": "CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR",
+        "authors": [
+          "Hamdan Al-Ali",
+          "Rufael Marew",
+          "Injy Hamed",
+          "Hanan Aldarmaki"
+        ],
+        "published": "2026-11-30",
+        "updated": "2026-11-30",
+        "url": "https://arxiv.org/abs/2611.41260",
+        "pdf_url": "https://arxiv.org/pdf/2611.41260",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.41102": {
+        "title": "VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost",
+        "authors": [
+          "Chompakorn Chaksangchaichot"
+        ],
+        "published": "2026-11-30",
+        "updated": "2026-12-04",
+        "url": "https://arxiv.org/abs/2611.41102",
+        "pdf_url": "https://arxiv.org/pdf/2611.41102",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.39970": {
+        "title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+        "authors": [
+          "Jiyun Chun",
+          "Samuele Cornell",
+          "Syed-Amad Hussain",
+          "Leibny Paola Garcia Perera",
+          "Ahmed Hassoon",
+          "Markus Müller",
+          "Thomas Schaaf",
+          "Andrew Perrault"
+        ],
+        "published": "2026-11-29",
+        "updated": "2026-11-29",
+        "url": "https://arxiv.org/abs/2611.39970",
+        "pdf_url": "https://arxiv.org/pdf/2611.39970",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.39913": {
+        "title": "Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English",
+        "authors": [
+          "Hamid Mojarad",
+          "Kevin Tang"
+        ],
+        "published": "2026-11-29",
+        "updated": "2026-11-29",
+        "url": "https://arxiv.org/abs/2611.39913",
+        "pdf_url": "https://arxiv.org/pdf/2611.39913",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.39498": {
+        "title": "EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence",
+        "authors": [
+          "Meiqing Shan",
+          "Aiqing Zhuo",
+          "Yujia Wu",
+          "Libin Ma",
+          "Baokun Pan",
+          "Xing Gao"
+        ],
+        "published": "2026-11-29",
+        "updated": "2026-11-29",
+        "url": "https://arxiv.org/abs/2611.39498",
+        "pdf_url": "https://arxiv.org/pdf/2611.39498",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.39339": {
+        "title": "Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting",
+        "authors": [
+          "Warit Sirichotedumrong",
+          "Adisai Na-Thalang",
+          "Shah Faisal Wani",
+          "Tanawin Samutsin",
+          "Sittipong Sripaisarnmongkol"
+        ],
+        "published": "2026-11-29",
+        "updated": "2026-11-29",
+        "url": "https://arxiv.org/abs/2611.39339",
+        "pdf_url": "https://arxiv.org/pdf/2611.39339",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.38714": {
+        "title": "Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates",
+        "authors": [
+          "Haoning Xu",
+          "Zhaoqing Li",
+          "Youjun Chen",
+          "Huimeng Wang",
+          "Zengrui Jin",
+          "Guinan Li",
+          "Jiajun Deng",
+          "Chengxi Deng",
+          "Tianzi Wang",
+          "Shujie Hu",
+          "Mingyu Cui",
+          "Mengzhe Geng",
+          "Xunying Liu"
+        ],
+        "published": "2026-11-28",
+        "updated": "2026-11-28",
+        "url": "https://arxiv.org/abs/2611.38714",
+        "pdf_url": "https://arxiv.org/pdf/2611.38714",
+        "code_url": "https://github.com/hanyxu/SASPG-pruning",
+        "code_source": "paper"
+      },
+      "2611.37690": {
+        "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+        "authors": [
+          "Jessica Wormald",
+          "Lauren Harrington"
+        ],
+        "published": "2026-11-27",
+        "updated": "2026-11-27",
+        "url": "https://arxiv.org/abs/2611.37690",
+        "pdf_url": "https://arxiv.org/pdf/2611.37690",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.37554": {
+        "title": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+        "authors": [
+          "Zhongzhen Ding",
+          "Yuxuan Wu",
+          "Zhaojie Luo"
+        ],
+        "published": "2026-11-27",
+        "updated": "2026-11-27",
+        "url": "https://arxiv.org/abs/2611.37554",
+        "pdf_url": "https://arxiv.org/pdf/2611.37554",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.37415": {
+        "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+        "authors": [
+          "Lauren Harrington",
+          "Jessica Wormald",
+          "Tallulah Buckley"
+        ],
+        "published": "2026-11-27",
+        "updated": "2026-11-27",
+        "url": "https://arxiv.org/abs/2611.37415",
+        "pdf_url": "https://arxiv.org/pdf/2611.37415",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.37088": {
+        "title": "Babelfish: Balancing Quality and Latency in SimulST",
+        "authors": [
+          "Shiyang Deng",
+          "Nanjie Li",
+          "Haihua Xu",
+          "Wei Shi",
+          "Hao Huang"
+        ],
+        "published": "2026-11-27",
+        "updated": "2026-11-27",
+        "url": "https://arxiv.org/abs/2611.37088",
+        "pdf_url": "https://arxiv.org/pdf/2611.37088",
+        "code_url": null,
+        "code_source": null
+      },
+      "2611.36848": {
+        "title": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
+        "authors": [
+          "Aditya Chatterjee",
+          "Sanjay Singh Chauhan",
+          "Prabhsimran Singh",
+          "Arushi Dhingra",
+          "Mayank Jain",
+          "Rahul Mittal"
+        ],
+        "published": "2026-11-27",
+        "updated": "2026-11-27",
+        "url": "https://arxiv.org/abs/2611.36848",
+        "pdf_url": "https://arxiv.org/pdf/2611.36848",
+        "code_url": null,
+        "code_source": null
       }
     }
   }
