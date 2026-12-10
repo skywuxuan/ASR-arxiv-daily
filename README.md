@@ -4,7 +4,7 @@
 
 [使用与部署说明](./docs/README.md#usage)
 
-> 最近成功抓取：2026-12-09T10:29:06+00:00（UTC）
+> 最近成功抓取：2026-12-10T02:40:14+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -14,14 +14,16 @@
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | 2026-12-08 | Syllable-based Tokenization Improves Robustness for Atypical Speech | Christopher Witzl et al. | [2612.12935](https://arxiv.org/abs/2612.12935) | [PDF](https://arxiv.org/pdf/2612.12935) | — |
-| 2026-12-08 | 2026-12-08 | Beyond Intelligibility: Minute-Long Lip-to-Speech | Hayata Yuasa et al. | [2612.12748](https://arxiv.org/abs/2612.12748) | [PDF](https://arxiv.org/pdf/2612.12748) | — |
-| 2026-12-08 | 2026-12-08 | Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction | Haoshen Wang et al. | [2612.12745](https://arxiv.org/abs/2612.12745) | [PDF](https://arxiv.org/pdf/2612.12745) | — |
-| 2026-12-08 | 2026-12-08 | Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition | Donghang Wu et al. | [2612.12673](https://arxiv.org/abs/2612.12673) | [PDF](https://arxiv.org/pdf/2612.12673) | — |
-| 2026-12-08 | 2026-12-08 | cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR | Taichi Nishimura et al. | [2612.12661](https://arxiv.org/abs/2612.12661) | [PDF](https://arxiv.org/pdf/2612.12661) | — |
-| 2026-12-08 | 2026-12-08 | Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall | Qiyang Sun et al. | [2612.12657](https://arxiv.org/abs/2612.12657) | [PDF](https://arxiv.org/pdf/2612.12657) | — |
-| 2026-12-08 | 2026-12-08 | Does Bias Jump at the Modality Boundary in LLM-based ASR? | Bo Su et al. | [2612.12426](https://arxiv.org/abs/2612.12426) | [PDF](https://arxiv.org/pdf/2612.12426) | — |
-| 2026-12-07 | 2026-12-07 | Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks | Tomoki Tanaka et al. | [2612.11193](https://arxiv.org/abs/2612.11193) | [PDF](https://arxiv.org/pdf/2612.11193) | — |
+| 2026-12-09 | 2026-12-09 | $\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis | Shih-Heng Wang et al. | [2612.14149](https://arxiv.org/abs/2612.14149) | [PDF](https://arxiv.org/pdf/2612.14149) | — |
+| 2026-12-08 | 2026-12-08 | A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels | Elias Naske et al. | [2612.13859](https://arxiv.org/abs/2612.13859) | [PDF](https://arxiv.org/pdf/2612.13859) | — |
+| 2026-12-08 | 2026-12-08 | Syllable-based Tokenization Improves Robustness for Atypical Speech | Christopher Witzl et al. | [2612.12935](https://arxiv.org/abs/2612.12935) | [PDF](https://arxiv.org/pdf/2612.12935) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
+| 2026-12-08 | 2026-12-08 | Beyond Intelligibility: Minute-Long Lip-to-Speech | Hayata Yuasa et al. | [2612.12748](https://arxiv.org/abs/2612.12748) | [PDF](https://arxiv.org/pdf/2612.12748) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-08 | 2026-12-08 | Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction | Haoshen Wang et al. | [2612.12745](https://arxiv.org/abs/2612.12745) | [PDF](https://arxiv.org/pdf/2612.12745) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-08 | 2026-12-08 | Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition | Donghang Wu et al. | [2612.12673](https://arxiv.org/abs/2612.12673) | [PDF](https://arxiv.org/pdf/2612.12673) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-08 | 2026-12-08 | cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR | Taichi Nishimura et al. | [2612.12661](https://arxiv.org/abs/2612.12661) | [PDF](https://arxiv.org/pdf/2612.12661) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-08 | 2026-12-09 | Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall | Qiyang Sun et al. | [2612.12657](https://arxiv.org/abs/2612.12657) | [PDF](https://arxiv.org/pdf/2612.12657) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
+| 2026-12-08 | 2026-12-08 | Does Bias Jump at the Modality Boundary in LLM-based ASR? | Bo Su et al. | [2612.12426](https://arxiv.org/abs/2612.12426) | [PDF](https://arxiv.org/pdf/2612.12426) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
+| 2026-12-07 | 2026-12-07 | Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks | Tomoki Tanaka et al. | [2612.11193](https://arxiv.org/abs/2612.11193) | [PDF](https://arxiv.org/pdf/2612.11193) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-07 | 2026-12-07 | Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs | Chung Tran et al. | [2612.10604](https://arxiv.org/abs/2612.10604) | [PDF](https://arxiv.org/pdf/2612.10604) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-07 | 2026-12-07 | Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR | Wei-Jun Mao et al. | [2612.10578](https://arxiv.org/abs/2612.10578) | [PDF](https://arxiv.org/pdf/2612.10578) | — |
 | 2026-12-07 | 2026-12-07 | Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation | Hong Han et al. | [2612.10498](https://arxiv.org/abs/2612.10498) | [PDF](https://arxiv.org/pdf/2612.10498) | — |

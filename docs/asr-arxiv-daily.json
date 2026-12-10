@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-09T10:29:06+00:00",
+  "last_fetched": "2026-12-10T02:40:14+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -6486,9 +6486,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12935",
         "pdf_url": "https://arxiv.org/pdf/2612.12935",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:07+00:00"
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:19+00:00"
       },
       "2612.12748": {
         "title": "Beyond Intelligibility: Minute-Long Lip-to-Speech",
@@ -6502,9 +6502,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12748",
         "pdf_url": "https://arxiv.org/pdf/2612.12748",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:09+00:00"
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:21+00:00"
       },
       "2612.12745": {
         "title": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
@@ -6518,9 +6518,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12745",
         "pdf_url": "https://arxiv.org/pdf/2612.12745",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:11+00:00"
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:23+00:00"
       },
       "2612.12673": {
         "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
@@ -6538,9 +6538,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12673",
         "pdf_url": "https://arxiv.org/pdf/2612.12673",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:13+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:25+00:00"
       },
       "2612.12661": {
         "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
@@ -6556,9 +6556,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12661",
         "pdf_url": "https://arxiv.org/pdf/2612.12661",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:15+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:27+00:00"
       },
       "2612.12657": {
         "title": "Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall",
@@ -6572,12 +6572,12 @@
           "Björn W. Schuller"
         ],
         "published": "2026-12-08",
-        "updated": "2026-12-08",
+        "updated": "2026-12-09",
         "url": "https://arxiv.org/abs/2612.12657",
         "pdf_url": "https://arxiv.org/pdf/2612.12657",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:17+00:00"
+        "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:29+00:00"
       },
       "2612.12426": {
         "title": "Does Bias Jump at the Modality Boundary in LLM-based ASR?",
@@ -6594,9 +6594,9 @@
         "updated": "2026-12-08",
         "url": "https://arxiv.org/abs/2612.12426",
         "pdf_url": "https://arxiv.org/pdf/2612.12426",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:19+00:00"
+        "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:31+00:00"
       },
       "2612.11193": {
         "title": "Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks",
@@ -6610,9 +6610,9 @@
         "updated": "2026-12-07",
         "url": "https://arxiv.org/abs/2612.11193",
         "pdf_url": "https://arxiv.org/pdf/2612.11193",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:21+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-10T02:40:34+00:00"
       },
       "2612.10604": {
         "title": "Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs",
@@ -7299,6 +7299,49 @@
         "pdf_url": "https://arxiv.org/pdf/2611.36848",
         "code_url": null,
         "code_source": null
+      },
+      "2612.14149": {
+        "title": "$\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis",
+        "authors": [
+          "Shih-Heng Wang",
+          "Tiantian Feng",
+          "Aditya Kommineni",
+          "Jackson Trager",
+          "Sajjad Shahabi",
+          "Hong Nguyen",
+          "Chenhao Wu",
+          "Ameya Godbole",
+          "Parsa Hejabi",
+          "Kerby Bennett",
+          "Georgios Chochlakis",
+          "Nick Weller",
+          "Benjamin A. T. Graham",
+          "Morteza Dehghani",
+          "Shrikanth Narayanan"
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14149",
+        "pdf_url": "https://arxiv.org/pdf/2612.14149",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-10T02:40:15+00:00"
+      },
+      "2612.13859": {
+        "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
+        "authors": [
+          "Elias Naske",
+          "Ling Sun",
+          "Ben Glidden",
+          "Shuju Shi"
+        ],
+        "published": "2026-12-08",
+        "updated": "2026-12-08",
+        "url": "https://arxiv.org/abs/2612.13859",
+        "pdf_url": "https://arxiv.org/pdf/2612.13859",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-10T02:40:17+00:00"
       }
     }
   }
