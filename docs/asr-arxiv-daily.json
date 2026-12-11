@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-10T02:40:14+00:00",
+  "last_fetched": "2026-12-11T05:33:55+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -6642,9 +6642,9 @@
         "updated": "2026-12-07",
         "url": "https://arxiv.org/abs/2612.10578",
         "pdf_url": "https://arxiv.org/pdf/2612.10578",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-09T10:29:26+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:10+00:00"
       },
       "2612.10498": {
         "title": "Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation",
@@ -6661,8 +6661,9 @@
         "updated": "2026-12-07",
         "url": "https://arxiv.org/abs/2612.10498",
         "pdf_url": "https://arxiv.org/pdf/2612.10498",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:12+00:00"
       },
       "2612.10316": {
         "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
@@ -6691,8 +6692,9 @@
         "updated": "2026-12-07",
         "url": "https://arxiv.org/abs/2612.10157",
         "pdf_url": "https://arxiv.org/pdf/2612.10157",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:14+00:00"
       },
       "2612.09175": {
         "title": "Mocktail2Vec: Speech Pretraining Without Isolated Sources",
@@ -7323,25 +7325,191 @@
         "updated": "2026-12-09",
         "url": "https://arxiv.org/abs/2612.14149",
         "pdf_url": "https://arxiv.org/pdf/2612.14149",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-10T02:40:15+00:00"
+        "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:06+00:00"
       },
       "2612.13859": {
         "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
         "authors": [
           "Elias Naske",
           "Ling Sun",
-          "Ben Glidden",
+          "Benjamin Glidden",
           "Shuju Shi"
         ],
         "published": "2026-12-08",
-        "updated": "2026-12-08",
+        "updated": "2026-12-10",
         "url": "https://arxiv.org/abs/2612.13859",
         "pdf_url": "https://arxiv.org/pdf/2612.13859",
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:08+00:00"
+      },
+      "2612.17287": {
+        "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+        "authors": [
+          "Masao Someki",
+          "Samuele Cornell",
+          "Kuang-Da Wang",
+          "Shinji Watanabe"
+        ],
+        "published": "2026-12-10",
+        "updated": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17287",
+        "pdf_url": "https://arxiv.org/pdf/2612.17287",
         "code_url": null,
         "code_source": null,
-        "code_checked_at": "2026-12-10T02:40:17+00:00"
+        "code_checked_at": "2026-12-11T05:33:55+00:00"
+      },
+      "2612.17066": {
+        "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
+        "authors": [
+          "Yushi Wang",
+          "Xiaobin Rong",
+          "Zeyan Song",
+          "Jun Gao",
+          "Jing Lu"
+        ],
+        "published": "2026-12-10",
+        "updated": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17066",
+        "pdf_url": "https://arxiv.org/pdf/2612.17066",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-11T05:33:57+00:00"
+      },
+      "2612.15931": {
+        "title": "How to Train a Frontier LLM-based ASR Model",
+        "authors": [
+          "Shiladitya Dutta",
+          "Zakaria Aldeneh",
+          "Shaoen Qin",
+          "Loren Lugosch",
+          "Zijin Gu",
+          "Tatiana Likhomanenko"
+        ],
+        "published": "2026-12-10",
+        "updated": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.15931",
+        "pdf_url": "https://arxiv.org/pdf/2612.15931",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-11T05:33:59+00:00"
+      },
+      "2612.14970": {
+        "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+        "authors": [
+          "Aswin Chandrasekaran"
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14970",
+        "pdf_url": "https://arxiv.org/pdf/2612.14970",
+        "code_url": "https://github.com/aswincsekar/l3-voice",
+        "code_source": "paper"
+      },
+      "2612.14803": {
+        "title": "VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition",
+        "authors": [
+          "Mingjie Chen",
+          "Hengyao Bao",
+          "Xiao Li",
+          "Yuanzhong Zheng",
+          "Youhai Jiang",
+          "Xuemin Zhao"
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14803",
+        "pdf_url": "https://arxiv.org/pdf/2612.14803",
+        "code_url": "https://github.com/VoxNexusAI/voxnexus-asr-bench",
+        "code_source": "paper"
+      },
+      "2612.14539": {
+        "title": "AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages",
+        "authors": [
+          "Thanni Adewuyi",
+          "Lily Aimas-Love",
+          "Samuel Omolaiye",
+          "Abdulquddus Ajibade",
+          "Oluwasegun Oguntuase",
+          "Eniola Benson",
+          "Ruth Ijeoma",
+          "Ifeoma Nwabueze",
+          "Oluwafunke Akinbuwa",
+          "Oluwamayowa Owoo",
+          "Sandra Oko-oba",
+          "Ekene Achebe",
+          "Sylvia Essessien",
+          "Jeremiah Adepoju",
+          "AbdulQahhar Okenla",
+          "Chibike Aniagor",
+          "Nicholas Bature",
+          "Princess Emmanuella Anyanwu",
+          "Abiodun Adereni"
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14539",
+        "pdf_url": "https://arxiv.org/pdf/2612.14539",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:01+00:00"
+      },
+      "2612.14389": {
+        "title": "Xing-Audio Technical Report",
+        "authors": [
+          "Yidan Cao",
+          "Hongjie Chen",
+          "Xiaomin Chen",
+          "Yu Chen",
+          "Mengjie Du",
+          "Wenxin Duo",
+          "Gao Gao",
+          "Fei Hao",
+          "Jiaxu He",
+          "Zhongjiang He",
+          "Qihan Hu",
+          "Jian Kang",
+          "Kelan Kuang",
+          "Jie Li",
+          "Yongxiang Li",
+          "Jie Lian",
+          "Boqing Liu",
+          "Gang Liu",
+          "Miao Liu",
+          "Yi Liu",
+          "Hang Lv",
+          "Bing Ma",
+          "Changhao Shan",
+          "Yaodong Song",
+          "Chao Wang",
+          "JinYang Wang",
+          "Qing Wang",
+          "Yiding Wang",
+          "Yuqian Wang",
+          "Guangmin Xia",
+          "Guanghui Xu",
+          "Pengyu Xu",
+          "Xiaopeng Xue",
+          "Xusheng Yang",
+          "Yan Yang",
+          "Yanbing Yang",
+          "Ailian Yao",
+          "Hui Zhang",
+          "Yuxin Zhang",
+          "Genliang Zhao",
+          "Jing Zhou",
+          "Yiming Zhou",
+          "Xuechao Zhu"
+        ],
+        "published": "2026-12-09",
+        "updated": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.14389",
+        "pdf_url": "https://arxiv.org/pdf/2612.14389",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-11T05:34:04+00:00"
       }
     }
   }

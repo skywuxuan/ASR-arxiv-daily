@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-10T02:40:14+00:00（UTC）
+> 最近成功抓取：2026-12-11T05:33:55+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,8 +18,15 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | 2026-12-09 | $\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis | Shih-Heng Wang et al. | [2612.14149](https://arxiv.org/abs/2612.14149) | [PDF](https://arxiv.org/pdf/2612.14149) | — |
-| 2026-12-08 | 2026-12-08 | A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels | Elias Naske et al. | [2612.13859](https://arxiv.org/abs/2612.13859) | [PDF](https://arxiv.org/pdf/2612.13859) | — |
+| 2026-12-10 | 2026-12-10 | ATLAS: Agentic ASR Tuning for Research Labor Scaling | Masao Someki et al. | [2612.17287](https://arxiv.org/abs/2612.17287) | [PDF](https://arxiv.org/pdf/2612.17287) | — |
+| 2026-12-10 | 2026-12-10 | Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention | Yushi Wang et al. | [2612.17066](https://arxiv.org/abs/2612.17066) | [PDF](https://arxiv.org/pdf/2612.17066) | — |
+| 2026-12-10 | 2026-12-10 | How to Train a Frontier LLM-based ASR Model | Shiladitya Dutta et al. | [2612.15931](https://arxiv.org/abs/2612.15931) | [PDF](https://arxiv.org/pdf/2612.15931) | — |
+| 2026-12-09 | 2026-12-09 | Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents | Aswin Chandrasekaran | [2612.14970](https://arxiv.org/abs/2612.14970) | [PDF](https://arxiv.org/pdf/2612.14970) | [论文链接](https://github.com/aswincsekar/l3-voice) |
+| 2026-12-09 | 2026-12-09 | VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition | Mingjie Chen et al. | [2612.14803](https://arxiv.org/abs/2612.14803) | [PDF](https://arxiv.org/pdf/2612.14803) | [论文链接](https://github.com/VoxNexusAI/voxnexus-asr-bench) |
+| 2026-12-09 | 2026-12-09 | AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages | Thanni Adewuyi et al. | [2612.14539](https://arxiv.org/abs/2612.14539) | [PDF](https://arxiv.org/pdf/2612.14539) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
+| 2026-12-09 | 2026-12-09 | Xing-Audio Technical Report | Yidan Cao et al. | [2612.14389](https://arxiv.org/abs/2612.14389) | [PDF](https://arxiv.org/pdf/2612.14389) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-09 | 2026-12-09 | $\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis | Shih-Heng Wang et al. | [2612.14149](https://arxiv.org/abs/2612.14149) | [PDF](https://arxiv.org/pdf/2612.14149) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
+| 2026-12-08 | 2026-12-10 | A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels | Elias Naske et al. | [2612.13859](https://arxiv.org/abs/2612.13859) | [PDF](https://arxiv.org/pdf/2612.13859) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-08 | 2026-12-08 | Syllable-based Tokenization Improves Robustness for Atypical Speech | Christopher Witzl et al. | [2612.12935](https://arxiv.org/abs/2612.12935) | [PDF](https://arxiv.org/pdf/2612.12935) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-08 | 2026-12-08 | Beyond Intelligibility: Minute-Long Lip-to-Speech | Hayata Yuasa et al. | [2612.12748](https://arxiv.org/abs/2612.12748) | [PDF](https://arxiv.org/pdf/2612.12748) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-08 | 2026-12-08 | Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction | Haoshen Wang et al. | [2612.12745](https://arxiv.org/abs/2612.12745) | [PDF](https://arxiv.org/pdf/2612.12745) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
@@ -29,10 +36,10 @@ layout: default
 | 2026-12-08 | 2026-12-08 | Does Bias Jump at the Modality Boundary in LLM-based ASR? | Bo Su et al. | [2612.12426](https://arxiv.org/abs/2612.12426) | [PDF](https://arxiv.org/pdf/2612.12426) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
 | 2026-12-07 | 2026-12-07 | Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks | Tomoki Tanaka et al. | [2612.11193](https://arxiv.org/abs/2612.11193) | [PDF](https://arxiv.org/pdf/2612.11193) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-07 | 2026-12-07 | Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs | Chung Tran et al. | [2612.10604](https://arxiv.org/abs/2612.10604) | [PDF](https://arxiv.org/pdf/2612.10604) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
-| 2026-12-07 | 2026-12-07 | Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR | Wei-Jun Mao et al. | [2612.10578](https://arxiv.org/abs/2612.10578) | [PDF](https://arxiv.org/pdf/2612.10578) | — |
-| 2026-12-07 | 2026-12-07 | Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation | Hong Han et al. | [2612.10498](https://arxiv.org/abs/2612.10498) | [PDF](https://arxiv.org/pdf/2612.10498) | — |
+| 2026-12-07 | 2026-12-07 | Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR | Wei-Jun Mao et al. | [2612.10578](https://arxiv.org/abs/2612.10578) | [PDF](https://arxiv.org/pdf/2612.10578) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-07 | 2026-12-07 | Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation | Hong Han et al. | [2612.10498](https://arxiv.org/abs/2612.10498) | [PDF](https://arxiv.org/pdf/2612.10498) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-07 | 2026-12-07 | Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models | Jia-Kai Dong et al. | [2612.10316](https://arxiv.org/abs/2612.10316) | [PDF](https://arxiv.org/pdf/2612.10316) | [论文链接](https://github.com/snooow1029/cloak) |
-| 2026-12-07 | 2026-12-07 | Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition | Ben Wooding et al. | [2612.10157](https://arxiv.org/abs/2612.10157) | [PDF](https://arxiv.org/pdf/2612.10157) | — |
+| 2026-12-07 | 2026-12-07 | Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition | Ben Wooding et al. | [2612.10157](https://arxiv.org/abs/2612.10157) | [PDF](https://arxiv.org/pdf/2612.10157) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-05 | 2026-12-05 | Mocktail2Vec: Speech Pretraining Without Isolated Sources | Yazan Othman et al. | [2612.09175](https://arxiv.org/abs/2612.09175) | [PDF](https://arxiv.org/pdf/2612.09175) | — |
 | 2026-12-05 | 2026-12-05 | Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving | Sezgin Saygili et al. | [2612.08475](https://arxiv.org/abs/2612.08475) | [PDF](https://arxiv.org/pdf/2612.08475) | [论文链接](https://github.com/0daycloud/spero-1) |
 | 2026-12-04 | 2026-12-04 | Speech-to-Text Translation for Swahili | Xinyi Vicky Xiang et al. | [2612.08323](https://arxiv.org/abs/2612.08323) | [PDF](https://arxiv.org/pdf/2612.08323) | — |
