@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-11T05:33:55+00:00",
+  "last_fetched": "2026-12-12T05:31:56+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -6707,8 +6707,9 @@
         "updated": "2026-12-05",
         "url": "https://arxiv.org/abs/2612.09175",
         "pdf_url": "https://arxiv.org/pdf/2612.09175",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:03+00:00"
       },
       "2612.08475": {
         "title": "Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving",
@@ -6736,8 +6737,9 @@
         "updated": "2026-12-04",
         "url": "https://arxiv.org/abs/2612.08323",
         "pdf_url": "https://arxiv.org/pdf/2612.08323",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:05+00:00"
       },
       "2612.08287": {
         "title": "Saidzoda-Tajik-MarbleNet-VAD: A Voice Activity Detector with 89.2K Parameters for Tajik Read Speech",
@@ -6754,8 +6756,9 @@
         "updated": "2026-12-04",
         "url": "https://arxiv.org/abs/2612.08287",
         "pdf_url": "https://arxiv.org/pdf/2612.08287",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:07+00:00"
       },
       "2612.07640": {
         "title": "The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption",
@@ -6768,8 +6771,9 @@
         "updated": "2026-12-07",
         "url": "https://arxiv.org/abs/2612.07640",
         "pdf_url": "https://arxiv.org/pdf/2612.07640",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:09+00:00"
       },
       "2612.07208": {
         "title": "Evaluating the Intelligibility-Articulatory Fidelity Trade-Off in Speaker-Dependent Articulatory Copy Synthesis",
@@ -6782,8 +6786,9 @@
         "updated": "2026-12-04",
         "url": "https://arxiv.org/abs/2612.07208",
         "pdf_url": "https://arxiv.org/pdf/2612.07208",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:11+00:00"
       },
       "2612.06464": {
         "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
@@ -6797,8 +6802,9 @@
         "updated": "2026-12-03",
         "url": "https://arxiv.org/abs/2612.06464",
         "pdf_url": "https://arxiv.org/pdf/2612.06464",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:13+00:00"
       },
       "2612.05293": {
         "title": "Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning",
@@ -6848,8 +6854,9 @@
         "updated": "2026-12-03",
         "url": "https://arxiv.org/abs/2612.05198",
         "pdf_url": "https://arxiv.org/pdf/2612.05198",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/paxalabs/paxa-poopeyasr",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:16+00:00"
       },
       "2612.05123": {
         "title": "EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation",
@@ -7357,9 +7364,9 @@
         "updated": "2026-12-10",
         "url": "https://arxiv.org/abs/2612.17287",
         "pdf_url": "https://arxiv.org/pdf/2612.17287",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-11T05:33:55+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:31:57+00:00"
       },
       "2612.17066": {
         "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
@@ -7374,9 +7381,9 @@
         "updated": "2026-12-10",
         "url": "https://arxiv.org/abs/2612.17066",
         "pdf_url": "https://arxiv.org/pdf/2612.17066",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-11T05:33:57+00:00"
+        "code_url": "https://github.com/Vincentqyw/cv-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:31:59+00:00"
       },
       "2612.15931": {
         "title": "How to Train a Frontier LLM-based ASR Model",
@@ -7392,9 +7399,9 @@
         "updated": "2026-12-10",
         "url": "https://arxiv.org/abs/2612.15931",
         "pdf_url": "https://arxiv.org/pdf/2612.15931",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-11T05:33:59+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-12T05:32:01+00:00"
       },
       "2612.14970": {
         "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
