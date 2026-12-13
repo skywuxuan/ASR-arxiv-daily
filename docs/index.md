@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-12T05:31:56+00:00（UTC）
+> 最近成功抓取：2026-12-13T04:05:59+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -50,16 +50,16 @@ layout: default
 | 2026-12-03 | 2026-12-03 | Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning | Xu Li et al. | [2612.05293](https://arxiv.org/abs/2612.05293) | [PDF](https://arxiv.org/pdf/2612.05293) | [论文链接](https://github.com/AmphionTeam/Listen-Then-Resynthesize) |
 | 2026-12-03 | 2026-12-03 | Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training | Khanh Le et al. | [2612.05245](https://arxiv.org/abs/2612.05245) | [PDF](https://arxiv.org/pdf/2612.05245) | [论文链接](https://github.com/khanld/text-stream-refinement) |
 | 2026-12-03 | 2026-12-03 | Paxa PoopeyASR: A Syllable-Rate Speech Recognizer for Thai and English | Pakorn Nathong et al. | [2612.05198](https://arxiv.org/abs/2612.05198) | [PDF](https://arxiv.org/pdf/2612.05198) | [候选仓库](https://github.com/paxalabs/paxa-poopeyasr) |
-| 2026-12-03 | 2026-12-03 | EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation | Chang Liu et al. | [2612.05123](https://arxiv.org/abs/2612.05123) | [PDF](https://arxiv.org/pdf/2612.05123) | — |
-| 2026-12-02 | 2026-12-02 | FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition | Fréjus A. A. Laleye et al. | [2612.04743](https://arxiv.org/abs/2612.04743) | [PDF](https://arxiv.org/pdf/2612.04743) | — |
-| 2026-12-02 | 2026-12-02 | Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning | Antigoni Klimi et al. | [2612.03953](https://arxiv.org/abs/2612.03953) | [PDF](https://arxiv.org/pdf/2612.03953) | — |
-| 2026-12-02 | 2026-12-02 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | Yun Chen et al. | [2612.03742](https://arxiv.org/abs/2612.03742) | [PDF](https://arxiv.org/pdf/2612.03742) | — |
-| 2026-12-02 | 2026-12-02 | Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models | Akshata | [2612.03605](https://arxiv.org/abs/2612.03605) | [PDF](https://arxiv.org/pdf/2612.03605) | — |
-| 2026-12-02 | 2026-12-02 | Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech | Sanjid Hasan et al. | [2612.03556](https://arxiv.org/abs/2612.03556) | [PDF](https://arxiv.org/pdf/2612.03556) | — |
-| 2026-12-01 | 2026-12-01 | Tiny Malaysian Speech-to-Text | Husein Zolkepli | [2612.02114](https://arxiv.org/abs/2612.02114) | [PDF](https://arxiv.org/pdf/2612.02114) | — |
-| 2026-12-01 | 2026-12-01 | Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering | Qixu Chen et al. | [2612.02017](https://arxiv.org/abs/2612.02017) | [PDF](https://arxiv.org/pdf/2612.02017) | — |
-| 2026-12-01 | 2026-12-05 | TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use | Tianchi Liu et al. | [2612.01891](https://arxiv.org/abs/2612.01891) | [PDF](https://arxiv.org/pdf/2612.01891) | — |
-| 2026-12-01 | 2026-12-01 | Xing-Audio4.0-ASR Technical Report | Bing Ma et al. | [2612.01575](https://arxiv.org/abs/2612.01575) | [PDF](https://arxiv.org/pdf/2612.01575) | — |
+| 2026-12-03 | 2026-12-03 | EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation | Chang Liu et al. | [2612.05123](https://arxiv.org/abs/2612.05123) | [PDF](https://arxiv.org/pdf/2612.05123) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-02 | 2026-12-02 | FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition | Fréjus A. A. Laleye et al. | [2612.04743](https://arxiv.org/abs/2612.04743) | [PDF](https://arxiv.org/pdf/2612.04743) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-02 | 2026-12-02 | Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning | Antigoni Klimi et al. | [2612.03953](https://arxiv.org/abs/2612.03953) | [PDF](https://arxiv.org/pdf/2612.03953) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-02 | 2026-12-02 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | Yun Chen et al. | [2612.03742](https://arxiv.org/abs/2612.03742) | [PDF](https://arxiv.org/pdf/2612.03742) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-02 | 2026-12-02 | Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models | Akshata | [2612.03605](https://arxiv.org/abs/2612.03605) | [PDF](https://arxiv.org/pdf/2612.03605) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-02 | 2026-12-02 | Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech | Sanjid Hasan et al. | [2612.03556](https://arxiv.org/abs/2612.03556) | [PDF](https://arxiv.org/pdf/2612.03556) | [候选仓库](https://github.com/iszhanjiawei/TTS_arxiv_daily) |
+| 2026-12-01 | 2026-12-01 | Tiny Malaysian Speech-to-Text | Husein Zolkepli | [2612.02114](https://arxiv.org/abs/2612.02114) | [PDF](https://arxiv.org/pdf/2612.02114) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-01 | 2026-12-01 | Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering | Qixu Chen et al. | [2612.02017](https://arxiv.org/abs/2612.02017) | [PDF](https://arxiv.org/pdf/2612.02017) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-01 | 2026-12-05 | TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use | Tianchi Liu et al. | [2612.01891](https://arxiv.org/abs/2612.01891) | [PDF](https://arxiv.org/pdf/2612.01891) | [候选仓库](https://github.com/tether-ai-research/qvac-transcribepsy) |
+| 2026-12-01 | 2026-12-01 | Xing-Audio4.0-ASR Technical Report | Bing Ma et al. | [2612.01575](https://arxiv.org/abs/2612.01575) | [PDF](https://arxiv.org/pdf/2612.01575) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-01 | 2026-12-02 | DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing | Jinming Zhang et al. | [2612.01480](https://arxiv.org/abs/2612.01480) | [PDF](https://arxiv.org/pdf/2612.01480) | — |
 | 2026-12-01 | 2026-12-01 | Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation | Jeremy H. M. Wong et al. | [2612.00912](https://arxiv.org/abs/2612.00912) | [PDF](https://arxiv.org/pdf/2612.00912) | — |
 | 2026-12-01 | 2026-12-01 | Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition | Jian Zhu et al. | [2612.00837](https://arxiv.org/abs/2612.00837) | [PDF](https://arxiv.org/pdf/2612.00837) | — |

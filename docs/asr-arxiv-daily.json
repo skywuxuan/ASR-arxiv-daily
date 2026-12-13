@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-12T05:31:56+00:00",
+  "last_fetched": "2026-12-13T04:05:59+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -6872,8 +6872,9 @@
         "updated": "2026-12-03",
         "url": "https://arxiv.org/abs/2612.05123",
         "pdf_url": "https://arxiv.org/pdf/2612.05123",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:05:59+00:00"
       },
       "2612.04743": {
         "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
@@ -6895,8 +6896,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.04743",
         "pdf_url": "https://arxiv.org/pdf/2612.04743",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:01+00:00"
       },
       "2612.03953": {
         "title": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
@@ -6913,8 +6915,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.03953",
         "pdf_url": "https://arxiv.org/pdf/2612.03953",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:03+00:00"
       },
       "2612.03742": {
         "title": "Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition",
@@ -6932,8 +6935,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.03742",
         "pdf_url": "https://arxiv.org/pdf/2612.03742",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:05+00:00"
       },
       "2612.03605": {
         "title": "Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models",
@@ -6944,8 +6948,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.03605",
         "pdf_url": "https://arxiv.org/pdf/2612.03605",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:07+00:00"
       },
       "2612.03556": {
         "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
@@ -6961,8 +6966,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.03556",
         "pdf_url": "https://arxiv.org/pdf/2612.03556",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/iszhanjiawei/TTS_arxiv_daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:09+00:00"
       },
       "2612.02114": {
         "title": "Tiny Malaysian Speech-to-Text",
@@ -6973,8 +6979,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.02114",
         "pdf_url": "https://arxiv.org/pdf/2612.02114",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:11+00:00"
       },
       "2612.02017": {
         "title": "Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering",
@@ -6986,8 +6993,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.02017",
         "pdf_url": "https://arxiv.org/pdf/2612.02017",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:13+00:00"
       },
       "2612.01891": {
         "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
@@ -7006,8 +7014,9 @@
         "updated": "2026-12-05",
         "url": "https://arxiv.org/abs/2612.01891",
         "pdf_url": "https://arxiv.org/pdf/2612.01891",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/tether-ai-research/qvac-transcribepsy",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:16+00:00"
       },
       "2612.01575": {
         "title": "Xing-Audio4.0-ASR Technical Report",
@@ -7043,8 +7052,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.01575",
         "pdf_url": "https://arxiv.org/pdf/2612.01575",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-13T04:06:18+00:00"
       },
       "2612.01480": {
         "title": "DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing",
