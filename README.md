@@ -4,7 +4,7 @@
 
 [使用与部署说明](./docs/README.md#usage)
 
-> 最近成功抓取：2026-12-13T04:05:59+00:00（UTC）
+> 最近成功抓取：2026-12-14T03:31:08+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -56,16 +56,16 @@
 | 2026-12-01 | 2026-12-01 | Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering | Qixu Chen et al. | [2612.02017](https://arxiv.org/abs/2612.02017) | [PDF](https://arxiv.org/pdf/2612.02017) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-01 | 2026-12-05 | TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use | Tianchi Liu et al. | [2612.01891](https://arxiv.org/abs/2612.01891) | [PDF](https://arxiv.org/pdf/2612.01891) | [候选仓库](https://github.com/tether-ai-research/qvac-transcribepsy) |
 | 2026-12-01 | 2026-12-01 | Xing-Audio4.0-ASR Technical Report | Bing Ma et al. | [2612.01575](https://arxiv.org/abs/2612.01575) | [PDF](https://arxiv.org/pdf/2612.01575) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
-| 2026-12-01 | 2026-12-02 | DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing | Jinming Zhang et al. | [2612.01480](https://arxiv.org/abs/2612.01480) | [PDF](https://arxiv.org/pdf/2612.01480) | — |
-| 2026-12-01 | 2026-12-01 | Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation | Jeremy H. M. Wong et al. | [2612.00912](https://arxiv.org/abs/2612.00912) | [PDF](https://arxiv.org/pdf/2612.00912) | — |
-| 2026-12-01 | 2026-12-01 | Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition | Jian Zhu et al. | [2612.00837](https://arxiv.org/abs/2612.00837) | [PDF](https://arxiv.org/pdf/2612.00837) | — |
-| 2026-12-01 | 2026-12-01 | Convolutional Dynamic Rotary Positional Encoding | Euijin Hong et al. | [2612.00675](https://arxiv.org/abs/2612.00675) | [PDF](https://arxiv.org/pdf/2612.00675) | — |
-| 2026-11-30 | 2026-11-30 | When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR | Shun Cheung et al. | [2611.41510](https://arxiv.org/abs/2611.41510) | [PDF](https://arxiv.org/pdf/2611.41510) | — |
-| 2026-11-30 | 2026-11-30 | CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR | Hamdan Al-Ali et al. | [2611.41260](https://arxiv.org/abs/2611.41260) | [PDF](https://arxiv.org/pdf/2611.41260) | — |
-| 2026-11-30 | 2026-12-04 | VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost | Chompakorn Chaksangchaichot | [2611.41102](https://arxiv.org/abs/2611.41102) | [PDF](https://arxiv.org/pdf/2611.41102) | — |
-| 2026-11-29 | 2026-11-29 | The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization | Jiyun Chun et al. | [2611.39970](https://arxiv.org/abs/2611.39970) | [PDF](https://arxiv.org/pdf/2611.39970) | — |
-| 2026-11-29 | 2026-11-29 | Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English | Hamid Mojarad et al. | [2611.39913](https://arxiv.org/abs/2611.39913) | [PDF](https://arxiv.org/pdf/2611.39913) | — |
-| 2026-11-29 | 2026-11-29 | EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence | Meiqing Shan et al. | [2611.39498](https://arxiv.org/abs/2611.39498) | [PDF](https://arxiv.org/pdf/2611.39498) | — |
+| 2026-12-01 | 2026-12-02 | DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing | Jinming Zhang et al. | [2612.01480](https://arxiv.org/abs/2612.01480) | [PDF](https://arxiv.org/pdf/2612.01480) | [候选仓库](https://github.com/iszhanjiawei/flow_matching_arxiv_daily) |
+| 2026-12-01 | 2026-12-01 | Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation | Jeremy H. M. Wong et al. | [2612.00912](https://arxiv.org/abs/2612.00912) | [PDF](https://arxiv.org/pdf/2612.00912) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-01 | 2026-12-01 | Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition | Jian Zhu et al. | [2612.00837](https://arxiv.org/abs/2612.00837) | [PDF](https://arxiv.org/pdf/2612.00837) | [候选仓库](https://github.com/david44hello/paper_aldous-fill-cover-time-conjecture) |
+| 2026-12-01 | 2026-12-01 | Convolutional Dynamic Rotary Positional Encoding | Euijin Hong et al. | [2612.00675](https://arxiv.org/abs/2612.00675) | [PDF](https://arxiv.org/pdf/2612.00675) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-30 | 2026-11-30 | When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR | Shun Cheung et al. | [2611.41510](https://arxiv.org/abs/2611.41510) | [PDF](https://arxiv.org/pdf/2611.41510) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-30 | 2026-11-30 | CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR | Hamdan Al-Ali et al. | [2611.41260](https://arxiv.org/abs/2611.41260) | [PDF](https://arxiv.org/pdf/2611.41260) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-30 | 2026-12-04 | VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost | Chompakorn Chaksangchaichot | [2611.41102](https://arxiv.org/abs/2611.41102) | [PDF](https://arxiv.org/pdf/2611.41102) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-29 | 2026-11-29 | The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization | Jiyun Chun et al. | [2611.39970](https://arxiv.org/abs/2611.39970) | [PDF](https://arxiv.org/pdf/2611.39970) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-29 | 2026-11-29 | Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English | Hamid Mojarad et al. | [2611.39913](https://arxiv.org/abs/2611.39913) | [PDF](https://arxiv.org/pdf/2611.39913) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-11-29 | 2026-11-29 | EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence | Meiqing Shan et al. | [2611.39498](https://arxiv.org/abs/2611.39498) | [PDF](https://arxiv.org/pdf/2611.39498) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-11-29 | 2026-11-29 | Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting | Warit Sirichotedumrong et al. | [2611.39339](https://arxiv.org/abs/2611.39339) | [PDF](https://arxiv.org/pdf/2611.39339) | — |
 | 2026-11-28 | 2026-11-28 | Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates | Haoning Xu et al. | [2611.38714](https://arxiv.org/abs/2611.38714) | [PDF](https://arxiv.org/pdf/2611.38714) | [论文链接](https://github.com/hanyxu/SASPG-pruning) |
 | 2026-11-27 | 2026-11-27 | Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance | Jessica Wormald et al. | [2611.37690](https://arxiv.org/abs/2611.37690) | [PDF](https://arxiv.org/pdf/2611.37690) | — |

@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-13T04:05:59+00:00",
+  "last_fetched": "2026-12-14T03:31:08+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7069,8 +7069,9 @@
         "updated": "2026-12-02",
         "url": "https://arxiv.org/abs/2612.01480",
         "pdf_url": "https://arxiv.org/pdf/2612.01480",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/iszhanjiawei/flow_matching_arxiv_daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:08+00:00"
       },
       "2612.00912": {
         "title": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
@@ -7082,8 +7083,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.00912",
         "pdf_url": "https://arxiv.org/pdf/2612.00912",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:10+00:00"
       },
       "2612.00837": {
         "title": "Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition",
@@ -7099,8 +7101,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.00837",
         "pdf_url": "https://arxiv.org/pdf/2612.00837",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/david44hello/paper_aldous-fill-cover-time-conjecture",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:12+00:00"
       },
       "2612.00675": {
         "title": "Convolutional Dynamic Rotary Positional Encoding",
@@ -7112,8 +7115,9 @@
         "updated": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.00675",
         "pdf_url": "https://arxiv.org/pdf/2612.00675",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:14+00:00"
       },
       "2611.41510": {
         "title": "When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR",
@@ -7126,8 +7130,9 @@
         "updated": "2026-11-30",
         "url": "https://arxiv.org/abs/2611.41510",
         "pdf_url": "https://arxiv.org/pdf/2611.41510",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:17+00:00"
       },
       "2611.41260": {
         "title": "CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR",
@@ -7141,8 +7146,9 @@
         "updated": "2026-11-30",
         "url": "https://arxiv.org/abs/2611.41260",
         "pdf_url": "https://arxiv.org/pdf/2611.41260",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:19+00:00"
       },
       "2611.41102": {
         "title": "VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost",
@@ -7153,8 +7159,9 @@
         "updated": "2026-12-04",
         "url": "https://arxiv.org/abs/2611.41102",
         "pdf_url": "https://arxiv.org/pdf/2611.41102",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:21+00:00"
       },
       "2611.39970": {
         "title": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
@@ -7172,8 +7179,9 @@
         "updated": "2026-11-29",
         "url": "https://arxiv.org/abs/2611.39970",
         "pdf_url": "https://arxiv.org/pdf/2611.39970",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:23+00:00"
       },
       "2611.39913": {
         "title": "Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English",
@@ -7185,8 +7193,9 @@
         "updated": "2026-11-29",
         "url": "https://arxiv.org/abs/2611.39913",
         "pdf_url": "https://arxiv.org/pdf/2611.39913",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:25+00:00"
       },
       "2611.39498": {
         "title": "EviBench: Multi-Modal Product Understanding under Missing and Conflicting Evidence",
@@ -7202,8 +7211,9 @@
         "updated": "2026-11-29",
         "url": "https://arxiv.org/abs/2611.39498",
         "pdf_url": "https://arxiv.org/pdf/2611.39498",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-14T03:31:27+00:00"
       },
       "2611.39339": {
         "title": "Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting",
