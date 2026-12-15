@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-14T03:31:08+00:00（UTC）
+> 最近成功抓取：2026-12-15T09:47:44+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,6 +18,17 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | 2026-12-14 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | Changhao Pan et al. | [2612.22854](https://arxiv.org/abs/2612.22854) | [PDF](https://arxiv.org/pdf/2612.22854) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-14 | 2026-12-14 | Cinematic Source Separation with Dialogue-Driven Sidechain Ducking | Atoof Shakir et al. | [2612.22588](https://arxiv.org/abs/2612.22588) | [PDF](https://arxiv.org/pdf/2612.22588) | [候选仓库](https://github.com/iszhanjiawei/dubbing-dubber-arxiv-daily) |
+| 2026-12-14 | 2026-12-14 | Fish Audio Realtime1-Mini Technical Report | Yifan Cheng et al. | [2612.21664](https://arxiv.org/abs/2612.21664) | [PDF](https://arxiv.org/pdf/2612.21664) | [论文链接](https://github.com/fishaudio/fish-realtime) |
+| 2026-12-14 | 2026-12-14 | Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition | Hyunjoo Cho et al. | [2612.21339](https://arxiv.org/abs/2612.21339) | [PDF](https://arxiv.org/pdf/2612.21339) | — |
+| 2026-12-13 | 2026-12-13 | QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model | Van Le | [2612.20962](https://arxiv.org/abs/2612.20962) | [PDF](https://arxiv.org/pdf/2612.20962) | [论文链接](https://github.com/vantbhp/QVan-30B) |
+| 2026-12-13 | 2026-12-13 | Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script | Hanif Rahman | [2612.20675](https://arxiv.org/abs/2612.20675) | [PDF](https://arxiv.org/pdf/2612.20675) | — |
+| 2026-12-13 | 2026-12-13 | RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement | Jiadong Zhao et al. | [2612.20486](https://arxiv.org/abs/2612.20486) | [PDF](https://arxiv.org/pdf/2612.20486) | — |
+| 2026-12-12 | 2026-12-12 | Findings of the SIMBig 2026 Shared Task on Automatic Speech Recognition and Language Resources for Indigenous Languages of South America | Elwin Huaman et al. | [2612.20019](https://arxiv.org/abs/2612.20019) | [PDF](https://arxiv.org/pdf/2612.20019) | — |
+| 2026-12-11 | 2026-12-11 | cohere-transcribe-2.0: Robust speech recognition with timestamps | Julian Mack et al. | [2612.19230](https://arxiv.org/abs/2612.19230) | [PDF](https://arxiv.org/pdf/2612.19230) | — |
+| 2026-12-11 | 2026-12-11 | Difference in Task Performance on Sparse Speech Representations | Wenjie Peng et al. | [2612.18817](https://arxiv.org/abs/2612.18817) | [PDF](https://arxiv.org/pdf/2612.18817) | — |
+| 2026-12-11 | 2026-12-11 | Certified Frame Pruning for CTC-Based Speech and Text Recognition | Kang Liu et al. | [2612.18572](https://arxiv.org/abs/2612.18572) | [PDF](https://arxiv.org/pdf/2612.18572) | — |
 | 2026-12-10 | 2026-12-10 | ATLAS: Agentic ASR Tuning for Research Labor Scaling | Masao Someki et al. | [2612.17287](https://arxiv.org/abs/2612.17287) | [PDF](https://arxiv.org/pdf/2612.17287) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-10 | 2026-12-10 | Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention | Yushi Wang et al. | [2612.17066](https://arxiv.org/abs/2612.17066) | [PDF](https://arxiv.org/pdf/2612.17066) | [候选仓库](https://github.com/Vincentqyw/cv-arxiv-daily) |
 | 2026-12-10 | 2026-12-10 | How to Train a Frontier LLM-based ASR Model | Shiladitya Dutta et al. | [2612.15931](https://arxiv.org/abs/2612.15931) | [PDF](https://arxiv.org/pdf/2612.15931) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |

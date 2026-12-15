@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-14T03:31:08+00:00",
+  "last_fetched": "2026-12-15T09:47:44+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7543,6 +7543,198 @@
         "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
         "code_source": "github_search",
         "code_checked_at": "2026-12-11T05:34:04+00:00"
+      },
+      "2612.22854": {
+        "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "authors": [
+          "Changhao Pan",
+          "Xueyi Pu",
+          "Yifu Chen",
+          "Ruiqi Li",
+          "Yu Zhang",
+          "Tianxiang Li",
+          "Chun Wang",
+          "Shengpeng Ji",
+          "Zhuan Zhou",
+          "Ke Lei",
+          "Zhou Zhao"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "url": "https://arxiv.org/abs/2612.22854",
+        "pdf_url": "https://arxiv.org/pdf/2612.22854",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T09:47:44+00:00"
+      },
+      "2612.22588": {
+        "title": "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking",
+        "authors": [
+          "Atoof Shakir",
+          "Florian Grötschla",
+          "Luca A. Lanzendörfer",
+          "Roger Wattenhofer"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "url": "https://arxiv.org/abs/2612.22588",
+        "pdf_url": "https://arxiv.org/pdf/2612.22588",
+        "code_url": "https://github.com/iszhanjiawei/dubbing-dubber-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T09:47:47+00:00"
+      },
+      "2612.21664": {
+        "title": "Fish Audio Realtime1-Mini Technical Report",
+        "authors": [
+          "Yifan Cheng",
+          "Shijia Liao",
+          "Jiahua Liu",
+          "Qingzheng Wang",
+          "Chang Zeng",
+          "Haoyang Zhang",
+          "Xiangyu Zhang",
+          "Xin Chen",
+          "Zeyuan Cui",
+          "Tianyi Guan",
+          "Shidong Li",
+          "Tianyu Li",
+          "Songting Liu",
+          "Yun Liu",
+          "Gangin Park",
+          "Jiawei Qian",
+          "Xuan Shi",
+          "Xuehao Yang"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "url": "https://arxiv.org/abs/2612.21664",
+        "pdf_url": "https://arxiv.org/pdf/2612.21664",
+        "code_url": "https://github.com/fishaudio/fish-realtime",
+        "code_source": "paper"
+      },
+      "2612.21339": {
+        "title": "Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition",
+        "authors": [
+          "Hyunjoo Cho",
+          "Younghee Jeong",
+          "Mohamed Khattab",
+          "Adrianna Paszkowska"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "url": "https://arxiv.org/abs/2612.21339",
+        "pdf_url": "https://arxiv.org/pdf/2612.21339",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:49+00:00"
+      },
+      "2612.20962": {
+        "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
+        "authors": [
+          "Van Le"
+        ],
+        "published": "2026-12-13",
+        "updated": "2026-12-13",
+        "url": "https://arxiv.org/abs/2612.20962",
+        "pdf_url": "https://arxiv.org/pdf/2612.20962",
+        "code_url": "https://github.com/vantbhp/QVan-30B",
+        "code_source": "paper"
+      },
+      "2612.20675": {
+        "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+        "authors": [
+          "Hanif Rahman"
+        ],
+        "published": "2026-12-13",
+        "updated": "2026-12-13",
+        "url": "https://arxiv.org/abs/2612.20675",
+        "pdf_url": "https://arxiv.org/pdf/2612.20675",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:51+00:00"
+      },
+      "2612.20486": {
+        "title": "RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement",
+        "authors": [
+          "Jiadong Zhao",
+          "Leyan Yang",
+          "Xiaobin Rong",
+          "Jiancheng Tao",
+          "Jing Lu"
+        ],
+        "published": "2026-12-13",
+        "updated": "2026-12-13",
+        "url": "https://arxiv.org/abs/2612.20486",
+        "pdf_url": "https://arxiv.org/pdf/2612.20486",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:53+00:00"
+      },
+      "2612.20019": {
+        "title": "Findings of the SIMBig 2026 Shared Task on Automatic Speech Recognition and Language Resources for Indigenous Languages of South America",
+        "authors": [
+          "Elwin Huaman",
+          "Johanna Cordova",
+          "Juan Antonio Lossio-Ventura",
+          "Hugo Alatrista-Salas",
+          "Damien Nouvel",
+          "Anna Korhonen"
+        ],
+        "published": "2026-12-12",
+        "updated": "2026-12-12",
+        "url": "https://arxiv.org/abs/2612.20019",
+        "pdf_url": "https://arxiv.org/pdf/2612.20019",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:55+00:00"
+      },
+      "2612.19230": {
+        "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+        "authors": [
+          "Julian Mack",
+          "Ekagra Ranjan",
+          "Shaun Cassini",
+          "Bharat Venkitesh",
+          "Dhruti Joshi",
+          "Pierre Richemond",
+          "Acyr Locatelli"
+        ],
+        "published": "2026-12-11",
+        "updated": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.19230",
+        "pdf_url": "https://arxiv.org/pdf/2612.19230",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:57+00:00"
+      },
+      "2612.18817": {
+        "title": "Difference in Task Performance on Sparse Speech Representations",
+        "authors": [
+          "Wenjie Peng",
+          "Chen Chen",
+          "Thomas Hain"
+        ],
+        "published": "2026-12-11",
+        "updated": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.18817",
+        "pdf_url": "https://arxiv.org/pdf/2612.18817",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:47:59+00:00"
+      },
+      "2612.18572": {
+        "title": "Certified Frame Pruning for CTC-Based Speech and Text Recognition",
+        "authors": [
+          "Kang Liu",
+          "Suyan Li"
+        ],
+        "published": "2026-12-11",
+        "updated": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.18572",
+        "pdf_url": "https://arxiv.org/pdf/2612.18572",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-15T09:48:01+00:00"
       }
     }
   }
