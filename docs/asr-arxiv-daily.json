@@ -7228,8 +7228,9 @@
         "updated": "2026-11-29",
         "url": "https://arxiv.org/abs/2611.39339",
         "pdf_url": "https://arxiv.org/pdf/2611.39339",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/pongib/typhoon-asr-inference",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:37+00:00"
       },
       "2611.38714": {
         "title": "Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates",
@@ -7265,8 +7266,9 @@
         "updated": "2026-11-27",
         "url": "https://arxiv.org/abs/2611.37690",
         "pdf_url": "https://arxiv.org/pdf/2611.37690",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:34+00:00"
       },
       "2611.37554": {
         "title": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
@@ -7279,8 +7281,9 @@
         "updated": "2026-11-27",
         "url": "https://arxiv.org/abs/2611.37554",
         "pdf_url": "https://arxiv.org/pdf/2611.37554",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:32+00:00"
       },
       "2611.37415": {
         "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
@@ -7293,8 +7296,9 @@
         "updated": "2026-11-27",
         "url": "https://arxiv.org/abs/2611.37415",
         "pdf_url": "https://arxiv.org/pdf/2611.37415",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:30+00:00"
       },
       "2611.37088": {
         "title": "Babelfish: Balancing Quality and Latency in SimulST",
@@ -7309,8 +7313,9 @@
         "updated": "2026-11-27",
         "url": "https://arxiv.org/abs/2611.37088",
         "pdf_url": "https://arxiv.org/pdf/2611.37088",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/timekettle/Babelfish-SimulST",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:28+00:00"
       },
       "2611.36848": {
         "title": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
@@ -7326,8 +7331,9 @@
         "updated": "2026-11-27",
         "url": "https://arxiv.org/abs/2611.36848",
         "pdf_url": "https://arxiv.org/pdf/2611.36848",
-        "code_url": null,
-        "code_source": null
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-15T04:35:26+00:00"
       },
       "2612.14149": {
         "title": "$\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis",
