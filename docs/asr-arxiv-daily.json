@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-15T09:47:44+00:00",
+  "last_fetched": "2026-12-16T05:43:34+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7479,10 +7479,12 @@
           "Chibike Aniagor",
           "Nicholas Bature",
           "Princess Emmanuella Anyanwu",
+          "Oluwadarasimi Oguntuase",
+          "Gerald Nweya",
           "Abiodun Adereni"
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-09",
+        "updated": "2026-12-15",
         "url": "https://arxiv.org/abs/2612.14539",
         "pdf_url": "https://arxiv.org/pdf/2612.14539",
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
@@ -7624,9 +7626,9 @@
         "updated": "2026-12-14",
         "url": "https://arxiv.org/abs/2612.21339",
         "pdf_url": "https://arxiv.org/pdf/2612.21339",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:49+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:36+00:00"
       },
       "2612.20962": {
         "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
@@ -7649,9 +7651,9 @@
         "updated": "2026-12-13",
         "url": "https://arxiv.org/abs/2612.20675",
         "pdf_url": "https://arxiv.org/pdf/2612.20675",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:51+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:38+00:00"
       },
       "2612.20486": {
         "title": "RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement",
@@ -7666,9 +7668,9 @@
         "updated": "2026-12-13",
         "url": "https://arxiv.org/abs/2612.20486",
         "pdf_url": "https://arxiv.org/pdf/2612.20486",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:53+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:40+00:00"
       },
       "2612.20019": {
         "title": "Findings of the SIMBig 2026 Shared Task on Automatic Speech Recognition and Language Resources for Indigenous Languages of South America",
@@ -7684,9 +7686,9 @@
         "updated": "2026-12-12",
         "url": "https://arxiv.org/abs/2612.20019",
         "pdf_url": "https://arxiv.org/pdf/2612.20019",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:55+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:42+00:00"
       },
       "2612.19230": {
         "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
@@ -7703,9 +7705,9 @@
         "updated": "2026-12-11",
         "url": "https://arxiv.org/abs/2612.19230",
         "pdf_url": "https://arxiv.org/pdf/2612.19230",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:57+00:00"
+        "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:45+00:00"
       },
       "2612.18817": {
         "title": "Difference in Task Performance on Sparse Speech Representations",
@@ -7718,9 +7720,9 @@
         "updated": "2026-12-11",
         "url": "https://arxiv.org/abs/2612.18817",
         "pdf_url": "https://arxiv.org/pdf/2612.18817",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-15T09:47:59+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:47+00:00"
       },
       "2612.18572": {
         "title": "Certified Frame Pruning for CTC-Based Speech and Text Recognition",
@@ -7732,9 +7734,30 @@
         "updated": "2026-12-11",
         "url": "https://arxiv.org/abs/2612.18572",
         "pdf_url": "https://arxiv.org/pdf/2612.18572",
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-16T05:43:49+00:00"
+      },
+      "2612.23471": {
+        "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+        "authors": [
+          "Shanil Puri",
+          "Woojeong Jin",
+          "Yashish M. Siriwardena",
+          "Cindy Tseng",
+          "Jayadev Billa",
+          "Tanmay Laud",
+          "Mufan Sang",
+          "Shinji Watanabe",
+          "Subhabrata Mukherjee"
+        ],
+        "published": "2026-12-15",
+        "updated": "2026-12-15",
+        "url": "https://arxiv.org/abs/2612.23471",
+        "pdf_url": "https://arxiv.org/pdf/2612.23471",
         "code_url": null,
         "code_source": null,
-        "code_checked_at": "2026-12-15T09:48:01+00:00"
+        "code_checked_at": "2026-12-16T05:43:34+00:00"
       }
     }
   }
