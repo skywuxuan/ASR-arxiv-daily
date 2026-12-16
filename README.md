@@ -4,7 +4,7 @@
 
 [使用与部署说明](./docs/README.md#usage)
 
-> 最近成功抓取：2026-12-16T05:43:34+00:00（UTC）
+> 最近成功抓取：2026-12-16T20:53:53+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -14,7 +14,7 @@
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | 2026-12-15 | Note to Self: Grounded Entity Memory for Conversational ASR | Shanil Puri et al. | [2612.23471](https://arxiv.org/abs/2612.23471) | [PDF](https://arxiv.org/pdf/2612.23471) | — |
+| 2026-12-15 | 2026-12-15 | Note to Self: Grounded Entity Memory for Conversational ASR | Shanil Puri et al. | [2612.23471](https://arxiv.org/abs/2612.23471) | [PDF](https://arxiv.org/pdf/2612.23471) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
 | 2026-12-14 | 2026-12-14 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | Changhao Pan et al. | [2612.22854](https://arxiv.org/abs/2612.22854) | [PDF](https://arxiv.org/pdf/2612.22854) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-14 | 2026-12-14 | Cinematic Source Separation with Dialogue-Driven Sidechain Ducking | Atoof Shakir et al. | [2612.22588](https://arxiv.org/abs/2612.22588) | [PDF](https://arxiv.org/pdf/2612.22588) | [候选仓库](https://github.com/iszhanjiawei/dubbing-dubber-arxiv-daily) |
 | 2026-12-14 | 2026-12-14 | Fish Audio Realtime1-Mini Technical Report | Yifan Cheng et al. | [2612.21664](https://arxiv.org/abs/2612.21664) | [PDF](https://arxiv.org/pdf/2612.21664) | [论文链接](https://github.com/fishaudio/fish-realtime) |
