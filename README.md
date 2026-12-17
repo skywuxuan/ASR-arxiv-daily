@@ -4,7 +4,7 @@
 
 [使用与部署说明](./docs/README.md#usage)
 
-> 最近成功抓取：2026-12-16T20:53:53+00:00（UTC）
+> 最近成功抓取：2026-12-17T17:47:10+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -14,6 +14,11 @@
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | 2026-12-16 | A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR | Bhaveenthan Kajanikanth et al. | [2612.26525](https://arxiv.org/abs/2612.26525) | [PDF](https://arxiv.org/pdf/2612.26525) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
+| 2026-12-16 | 2026-12-16 | SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans | Dinh Nam Pham et al. | [2612.26353](https://arxiv.org/abs/2612.26353) | [PDF](https://arxiv.org/pdf/2612.26353) | [论文链接](https://github.com/mtec-TUB/SyDH) |
+| 2026-12-16 | 2026-12-16 | LIVoice-Simul Technical Report | Hao Guo et al. | [2612.26159](https://arxiv.org/abs/2612.26159) | [PDF](https://arxiv.org/pdf/2612.26159) | [候选仓库](https://github.com/Tencent/LIVoice-Simul) |
+| 2026-12-16 | 2026-12-16 | Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation | Yuanzhong Zheng et al. | [2612.26096](https://arxiv.org/abs/2612.26096) | [PDF](https://arxiv.org/pdf/2612.26096) | — |
+| 2026-12-15 | 2026-12-15 | Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR | Arturo Oncevay et al. | [2612.25566](https://arxiv.org/abs/2612.25566) | [PDF](https://arxiv.org/pdf/2612.25566) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-15 | 2026-12-15 | Note to Self: Grounded Entity Memory for Conversational ASR | Shanil Puri et al. | [2612.23471](https://arxiv.org/abs/2612.23471) | [PDF](https://arxiv.org/pdf/2612.23471) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
 | 2026-12-14 | 2026-12-14 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | Changhao Pan et al. | [2612.22854](https://arxiv.org/abs/2612.22854) | [PDF](https://arxiv.org/pdf/2612.22854) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-14 | 2026-12-14 | Cinematic Source Separation with Dialogue-Driven Sidechain Ducking | Atoof Shakir et al. | [2612.22588](https://arxiv.org/abs/2612.22588) | [PDF](https://arxiv.org/pdf/2612.22588) | [候选仓库](https://github.com/iszhanjiawei/dubbing-dubber-arxiv-daily) |
@@ -30,8 +35,8 @@
 | 2026-12-10 | 2026-12-10 | Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention | Yushi Wang et al. | [2612.17066](https://arxiv.org/abs/2612.17066) | [PDF](https://arxiv.org/pdf/2612.17066) | [候选仓库](https://github.com/Vincentqyw/cv-arxiv-daily) |
 | 2026-12-10 | 2026-12-10 | How to Train a Frontier LLM-based ASR Model | Shiladitya Dutta et al. | [2612.15931](https://arxiv.org/abs/2612.15931) | [PDF](https://arxiv.org/pdf/2612.15931) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-09 | 2026-12-09 | Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents | Aswin Chandrasekaran | [2612.14970](https://arxiv.org/abs/2612.14970) | [PDF](https://arxiv.org/pdf/2612.14970) | [论文链接](https://github.com/aswincsekar/l3-voice) |
-| 2026-12-09 | 2026-12-09 | VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition | Mingjie Chen et al. | [2612.14803](https://arxiv.org/abs/2612.14803) | [PDF](https://arxiv.org/pdf/2612.14803) | [论文链接](https://github.com/VoxNexusAI/voxnexus-asr-bench) |
-| 2026-12-09 | 2026-12-15 | AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages | Thanni Adewuyi et al. | [2612.14539](https://arxiv.org/abs/2612.14539) | [PDF](https://arxiv.org/pdf/2612.14539) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
+| 2026-12-09 | 2026-12-16 | VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition | Mingjie Chen et al. | [2612.14803](https://arxiv.org/abs/2612.14803) | [PDF](https://arxiv.org/pdf/2612.14803) | [论文链接](https://github.com/VoxNexusAI/voxnexus-asr-bench) |
+| 2026-12-09 | 2026-12-16 | HelpMum AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages | Thanni Adewuyi et al. | [2612.14539](https://arxiv.org/abs/2612.14539) | [PDF](https://arxiv.org/pdf/2612.14539) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-09 | 2026-12-09 | Xing-Audio Technical Report | Yidan Cao et al. | [2612.14389](https://arxiv.org/abs/2612.14389) | [PDF](https://arxiv.org/pdf/2612.14389) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-09 | 2026-12-09 | $\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis | Shih-Heng Wang et al. | [2612.14149](https://arxiv.org/abs/2612.14149) | [PDF](https://arxiv.org/pdf/2612.14149) | [候选仓库](https://github.com/arxivsub/arXivSub_daily_arxiv) |
 | 2026-12-08 | 2026-12-10 | A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels | Elias Naske et al. | [2612.13859](https://arxiv.org/abs/2612.13859) | [PDF](https://arxiv.org/pdf/2612.13859) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |

@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-16T20:53:53+00:00",
+  "last_fetched": "2026-12-17T17:47:10+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7448,18 +7448,23 @@
           "Hengyao Bao",
           "Xiao Li",
           "Yuanzhong Zheng",
+          "Gongfan Cao",
+          "Jin Chen",
+          "Peng Shen",
+          "Zebiao Zhou",
           "Youhai Jiang",
-          "Xuemin Zhao"
+          "Xuemin Zhao",
+          "Dong Yu"
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-09",
+        "updated": "2026-12-16",
         "url": "https://arxiv.org/abs/2612.14803",
         "pdf_url": "https://arxiv.org/pdf/2612.14803",
         "code_url": "https://github.com/VoxNexusAI/voxnexus-asr-bench",
         "code_source": "paper"
       },
       "2612.14539": {
-        "title": "AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages",
+        "title": "HelpMum AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages",
         "authors": [
           "Thanni Adewuyi",
           "Lily Aimas-Love",
@@ -7484,7 +7489,7 @@
           "Abiodun Adereni"
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-15",
+        "updated": "2026-12-16",
         "url": "https://arxiv.org/abs/2612.14539",
         "pdf_url": "https://arxiv.org/pdf/2612.14539",
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
@@ -7758,6 +7763,109 @@
         "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
         "code_source": "github_search",
         "code_checked_at": "2026-12-16T20:53:54+00:00"
+      },
+      "2612.26525": {
+        "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
+        "authors": [
+          "Bhaveenthan Kajanikanth",
+          "Uthayasanker Thayasivam"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.26525",
+        "pdf_url": "https://arxiv.org/pdf/2612.26525",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-17T17:47:11+00:00"
+      },
+      "2612.26353": {
+        "title": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+        "authors": [
+          "Dinh Nam Pham",
+          "Alexander Wißmann",
+          "Jasmin Riegel",
+          "Tobias Reichenbach",
+          "Dorothea Kolossa"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.26353",
+        "pdf_url": "https://arxiv.org/pdf/2612.26353",
+        "code_url": "https://github.com/mtec-TUB/SyDH",
+        "code_source": "paper"
+      },
+      "2612.26159": {
+        "title": "LIVoice-Simul Technical Report",
+        "authors": [
+          "Hao Guo",
+          "Wenqiang Liu",
+          "Zeyang Song",
+          "Haoming Li",
+          "Yangjing Zhou",
+          "Zihan Li",
+          "Zezhong Jin",
+          "Zaitian Wang",
+          "Jin Li",
+          "Aokai Hao",
+          "Junyao Yang",
+          "Zhaoyu Wang",
+          "Boyu Di",
+          "Zegao Yu",
+          "Xinyu Yang",
+          "Songqing Yang",
+          "Xiaoping Lei",
+          "Yuchen Song",
+          "Yucheng Huang",
+          "Junxuan Huang",
+          "Haiman Situ",
+          "Hao Fu",
+          "Liang Wang",
+          "Ruidong Wang",
+          "Zeng Zhao"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.26159",
+        "pdf_url": "https://arxiv.org/pdf/2612.26159",
+        "code_url": "https://github.com/Tencent/LIVoice-Simul",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-17T17:47:13+00:00"
+      },
+      "2612.26096": {
+        "title": "Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation",
+        "authors": [
+          "Yuanzhong Zheng",
+          "An Zhu",
+          "Mingjie Chen",
+          "Youhai Jiang"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.26096",
+        "pdf_url": "https://arxiv.org/pdf/2612.26096",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-17T17:47:15+00:00"
+      },
+      "2612.25566": {
+        "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+        "authors": [
+          "Arturo Oncevay",
+          "Aaron Arana",
+          "Flavio Corvetto",
+          "Jafeth Cuyo",
+          "Daniel Malca",
+          "Pool Pocco",
+          "Eliezer Villarreal",
+          "Juan Zavala"
+        ],
+        "published": "2026-12-15",
+        "updated": "2026-12-15",
+        "url": "https://arxiv.org/abs/2612.25566",
+        "pdf_url": "https://arxiv.org/pdf/2612.25566",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-17T17:47:17+00:00"
       }
     }
   }
