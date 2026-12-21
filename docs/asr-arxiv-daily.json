@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-17T17:47:10+00:00",
+  "last_fetched": "2026-12-21T04:46:25+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7544,7 +7544,7 @@
           "Xuechao Zhu"
         ],
         "published": "2026-12-09",
-        "updated": "2026-12-09",
+        "updated": "2026-12-17",
         "url": "https://arxiv.org/abs/2612.14389",
         "pdf_url": "https://arxiv.org/pdf/2612.14389",
         "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
@@ -7843,9 +7843,9 @@
         "updated": "2026-12-16",
         "url": "https://arxiv.org/abs/2612.26096",
         "pdf_url": "https://arxiv.org/pdf/2612.26096",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-17T17:47:15+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:42+00:00"
       },
       "2612.25566": {
         "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
@@ -7866,6 +7866,159 @@
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
         "code_source": "github_search",
         "code_checked_at": "2026-12-17T17:47:17+00:00"
+      },
+      "2612.30247": {
+        "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+        "authors": [
+          "Haoyuan Yang",
+          "Dongmei Wang",
+          "Yang Liu",
+          "Xiaohang Sun",
+          "Fanjie Kong",
+          "Zhu Liu",
+          "Rohith Mysore Vijaya Kumar",
+          "Yuzong Liu"
+        ],
+        "published": "2026-12-18",
+        "updated": "2026-12-18",
+        "url": "https://arxiv.org/abs/2612.30247",
+        "pdf_url": "https://arxiv.org/pdf/2612.30247",
+        "code_url": "https://github.com/iszhanjiawei/TTS_arxiv_daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:25+00:00"
+      },
+      "2612.29323": {
+        "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+        "authors": [
+          "Guanzheng Wei",
+          "Ziyi Zhao"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.29323",
+        "pdf_url": "https://arxiv.org/pdf/2612.29323",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:27+00:00"
+      },
+      "2612.29162": {
+        "title": "WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors",
+        "authors": [
+          "Eyad Nasr",
+          "Muhammad Zaid Dar",
+          "Furqan Sajjad",
+          "Reham Mohamed Aburas"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.29162",
+        "pdf_url": "https://arxiv.org/pdf/2612.29162",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:30+00:00"
+      },
+      "2612.29100": {
+        "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
+        "authors": [
+          "Mackenzie Jorgensen",
+          "Nneoma Ogbonna",
+          "Miri Zilka",
+          "Muffy Calder",
+          "Marion Oswald"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.29100",
+        "pdf_url": "https://arxiv.org/pdf/2612.29100",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:32+00:00"
+      },
+      "2612.28904": {
+        "title": "Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data",
+        "authors": [
+          "Phurinat Polasa",
+          "Thanapon Thanadunpremdet",
+          "Pattarapol Vanitchayakitpaiboon",
+          "Phatthanasak Kraiduang",
+          "Kritpawit Soongswang",
+          "Narabodee Rodjananant",
+          "Saksorn Ruangtanusak"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.28904",
+        "pdf_url": "https://arxiv.org/pdf/2612.28904",
+        "code_url": "https://github.com/RowanSu/MultimodalAIHot-Hub",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:34+00:00"
+      },
+      "2612.28286": {
+        "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+        "authors": [
+          "Guilherme C. Oliveira",
+          "Dominic Dwyer",
+          "Stephanie Fong",
+          "Leandro A. Passos",
+          "Dan Mo",
+          "Benjamin Dixon",
+          "Phillip Wolff",
+          "Scott W. Woods",
+          "Martha Shenton",
+          "Barnaby Nelson",
+          "Zongyuan Ge"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.28286",
+        "pdf_url": "https://arxiv.org/pdf/2612.28286",
+        "code_url": "https://github.com/GuiCamargoX/dialog-deid",
+        "code_source": "paper"
+      },
+      "2612.28106": {
+        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+        "authors": [
+          "Harsh Pare",
+          "Naman Jain",
+          "Jayakrishna Sahit Patnala",
+          "Sachin Kumar Singh",
+          "Siddharth Batra"
+        ],
+        "published": "2026-12-17",
+        "updated": "2026-12-17",
+        "url": "https://arxiv.org/abs/2612.28106",
+        "pdf_url": "https://arxiv.org/pdf/2612.28106",
+        "code_url": "https://github.com/tazolabs/DECIDE",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:36+00:00"
+      },
+      "2612.27663": {
+        "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+        "authors": [
+          "Mohammad Sadegh Rasooli",
+          "Chao-Wei Huang",
+          "Suwon Shon"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.27663",
+        "pdf_url": "https://arxiv.org/pdf/2612.27663",
+        "code_url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:38+00:00"
+      },
+      "2612.27501": {
+        "title": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
+        "authors": [
+          "Amirlan Kalmukhan"
+        ],
+        "published": "2026-12-16",
+        "updated": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.27501",
+        "pdf_url": "https://arxiv.org/pdf/2612.27501",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-21T04:46:40+00:00"
       }
     }
   }
