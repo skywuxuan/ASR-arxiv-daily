@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-21T20:55:25+00:00（UTC）
+> 最近成功抓取：2026-12-22T18:57:26+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,6 +18,10 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 | 2026-12-20 | RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing | Waris Quamer et al. | [2612.33701](https://arxiv.org/abs/2612.33701) | [PDF](https://arxiv.org/pdf/2612.33701) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-19 | 2026-12-19 | LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework | Shoutao Guo et al. | [2612.32383](https://arxiv.org/abs/2612.32383) | [PDF](https://arxiv.org/pdf/2612.32383) | — |
+| 2026-12-19 | 2026-12-19 | Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French | Papa Séga Wade | [2612.32234](https://arxiv.org/abs/2612.32234) | [PDF](https://arxiv.org/pdf/2612.32234) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
+| 2026-12-18 | 2026-12-18 | NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks | Ridlo Abelian | [2612.31735](https://arxiv.org/abs/2612.31735) | [PDF](https://arxiv.org/pdf/2612.31735) | [候选仓库](https://github.com/iszhanjiawei/TTS_arxiv_daily) |
 | 2026-12-18 | 2026-12-18 | Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation | Haoyuan Yang et al. | [2612.30247](https://arxiv.org/abs/2612.30247) | [PDF](https://arxiv.org/pdf/2612.30247) | [候选仓库](https://github.com/iszhanjiawei/TTS_arxiv_daily) |
 | 2026-12-17 | 2026-12-17 | How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words | Guanzheng Wei et al. | [2612.29323](https://arxiv.org/abs/2612.29323) | [PDF](https://arxiv.org/pdf/2612.29323) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-17 | 2026-12-17 | WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors | Eyad Nasr et al. | [2612.29162](https://arxiv.org/abs/2612.29162) | [PDF](https://arxiv.org/pdf/2612.29162) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |

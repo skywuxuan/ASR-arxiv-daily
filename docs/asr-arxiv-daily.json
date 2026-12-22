@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-21T20:55:25+00:00",
+  "last_fetched": "2026-12-22T18:57:26+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8019,6 +8019,65 @@
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
         "code_source": "github_search",
         "code_checked_at": "2026-12-21T04:46:40+00:00"
+      },
+      "2612.33701": {
+        "title": "RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing",
+        "authors": [
+          "Waris Quamer",
+          "Mu-Ruei Tseng",
+          "Ghady Nasrallah",
+          "Ricardo Gutierrez-Osuna"
+        ],
+        "published": "2026-12-20",
+        "updated": "2026-12-20",
+        "url": "https://arxiv.org/abs/2612.33701",
+        "pdf_url": "https://arxiv.org/pdf/2612.33701",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-22T18:57:26+00:00"
+      },
+      "2612.32383": {
+        "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+        "authors": [
+          "Shoutao Guo",
+          "Mengyu Bu",
+          "Yan Zhou",
+          "Yun Hong",
+          "Yang Feng"
+        ],
+        "published": "2026-12-19",
+        "updated": "2026-12-19",
+        "url": "https://arxiv.org/abs/2612.32383",
+        "pdf_url": "https://arxiv.org/pdf/2612.32383",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-22T18:57:28+00:00"
+      },
+      "2612.32234": {
+        "title": "Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French",
+        "authors": [
+          "Papa Séga Wade"
+        ],
+        "published": "2026-12-19",
+        "updated": "2026-12-19",
+        "url": "https://arxiv.org/abs/2612.32234",
+        "pdf_url": "https://arxiv.org/pdf/2612.32234",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-22T18:57:30+00:00"
+      },
+      "2612.31735": {
+        "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+        "authors": [
+          "Ridlo Abelian"
+        ],
+        "published": "2026-12-18",
+        "updated": "2026-12-18",
+        "url": "https://arxiv.org/abs/2612.31735",
+        "pdf_url": "https://arxiv.org/pdf/2612.31735",
+        "code_url": "https://github.com/iszhanjiawei/TTS_arxiv_daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-22T18:57:32+00:00"
       }
     }
   }
