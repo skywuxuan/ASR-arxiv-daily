@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-23T05:24:58+00:00（UTC）
+> 最近成功抓取：2026-12-23T18:49:48+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,12 +18,12 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-22 | 2026-12-22 | TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking | Jing Peng et al. | [2612.37299](https://arxiv.org/abs/2612.37299) | [PDF](https://arxiv.org/pdf/2612.37299) | — |
-| 2026-12-22 | 2026-12-22 | An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR | Qiang Gao et al. | [2612.37259](https://arxiv.org/abs/2612.37259) | [PDF](https://arxiv.org/pdf/2612.37259) | — |
+| 2026-12-22 | 2026-12-22 | TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking | Jing Peng et al. | [2612.37299](https://arxiv.org/abs/2612.37299) | [PDF](https://arxiv.org/pdf/2612.37299) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-22 | 2026-12-22 | An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR | Qiang Gao et al. | [2612.37259](https://arxiv.org/abs/2612.37259) | [PDF](https://arxiv.org/pdf/2612.37259) | [候选仓库](https://github.com/RowanSu/MultimodalAIHot-Hub) |
 | 2026-12-22 | 2026-12-22 | dots.scribe Technical Report | Yufeng Ma et al. | [2612.37240](https://arxiv.org/abs/2612.37240) | [PDF](https://arxiv.org/pdf/2612.37240) | [论文链接](https://github.com/studio-dots-ai/dots.scribe) |
 | 2026-12-22 | 2026-12-22 | Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent | Qize Yu et al. | [2612.36607](https://arxiv.org/abs/2612.36607) | [PDF](https://arxiv.org/pdf/2612.36607) | [论文链接](https://github.com/Skywalker-yqz/Skydive-Neo) |
-| 2026-12-22 | 2026-12-22 | ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set | Bilal Emir Uçar et al. | [2612.36347](https://arxiv.org/abs/2612.36347) | [PDF](https://arxiv.org/pdf/2612.36347) | — |
-| 2026-12-22 | 2026-12-22 | CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing | Yash Vyas | [2612.36307](https://arxiv.org/abs/2612.36307) | [PDF](https://arxiv.org/pdf/2612.36307) | — |
+| 2026-12-22 | 2026-12-22 | ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set | Bilal Emir Uçar et al. | [2612.36347](https://arxiv.org/abs/2612.36347) | [PDF](https://arxiv.org/pdf/2612.36347) | [候选仓库](https://github.com/ThinkVoiceAI/ThinkVoice-Santral) |
+| 2026-12-22 | 2026-12-22 | CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing | Yash Vyas | [2612.36307](https://arxiv.org/abs/2612.36307) | [PDF](https://arxiv.org/pdf/2612.36307) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-20 | 2026-12-20 | RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing | Waris Quamer et al. | [2612.33701](https://arxiv.org/abs/2612.33701) | [PDF](https://arxiv.org/pdf/2612.33701) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-19 | 2026-12-19 | LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework | Shoutao Guo et al. | [2612.32383](https://arxiv.org/abs/2612.32383) | [PDF](https://arxiv.org/pdf/2612.32383) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-19 | 2026-12-19 | Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French | Papa Séga Wade | [2612.32234](https://arxiv.org/abs/2612.32234) | [PDF](https://arxiv.org/pdf/2612.32234) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
