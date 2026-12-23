@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-22T18:57:26+00:00",
+  "last_fetched": "2026-12-23T05:24:58+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7880,7 +7880,7 @@
           "Yuzong Liu"
         ],
         "published": "2026-12-18",
-        "updated": "2026-12-18",
+        "updated": "2026-12-22",
         "url": "https://arxiv.org/abs/2612.30247",
         "pdf_url": "https://arxiv.org/pdf/2612.30247",
         "code_url": "https://github.com/iszhanjiawei/TTS_arxiv_daily",
@@ -8049,9 +8049,9 @@
         "updated": "2026-12-19",
         "url": "https://arxiv.org/abs/2612.32383",
         "pdf_url": "https://arxiv.org/pdf/2612.32383",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-22T18:57:28+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-23T05:25:07+00:00"
       },
       "2612.32234": {
         "title": "Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French",
@@ -8078,6 +8078,131 @@
         "code_url": "https://github.com/iszhanjiawei/TTS_arxiv_daily",
         "code_source": "github_search",
         "code_checked_at": "2026-12-22T18:57:32+00:00"
+      },
+      "2612.37299": {
+        "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+        "authors": [
+          "Jing Peng",
+          "Lizheng Wang",
+          "Bowen Wang",
+          "Hanqi Li",
+          "Ruichen Sun",
+          "Yuncong Hu",
+          "Kai Yu"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.37299",
+        "pdf_url": "https://arxiv.org/pdf/2612.37299",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-23T05:24:59+00:00"
+      },
+      "2612.37259": {
+        "title": "An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR",
+        "authors": [
+          "Qiang Gao",
+          "Haiwei Wu",
+          "Yanqing Sun",
+          "Yitao Duan"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.37259",
+        "pdf_url": "https://arxiv.org/pdf/2612.37259",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-23T05:25:01+00:00"
+      },
+      "2612.37240": {
+        "title": "dots.scribe Technical Report",
+        "authors": [
+          "Yufeng Ma",
+          "Jing Peng",
+          "Junfeng Tian",
+          "Da Zheng",
+          "Bohan Li",
+          "Hankun Wang",
+          "Shi Lian",
+          "Changtao Li",
+          "Chiyang Zeng",
+          "Yun Xing",
+          "Yun Tian",
+          "La Mi",
+          "Hongye Luan",
+          "Colin Zhang",
+          "Shuai Wang",
+          "Kai Yu"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.37240",
+        "pdf_url": "https://arxiv.org/pdf/2612.37240",
+        "code_url": "https://github.com/studio-dots-ai/dots.scribe",
+        "code_source": "paper"
+      },
+      "2612.36607": {
+        "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+        "authors": [
+          "Qize Yu",
+          "Yue Chen",
+          "Hongming Chen",
+          "Ziteng Cui",
+          "Minghua He",
+          "Haojun Zhang",
+          "Jiarui Lu",
+          "Ji Xie",
+          "Yuran Wang",
+          "Wenxuan Song",
+          "Yan Qin",
+          "Jiarui Wang",
+          "Junbo Niu",
+          "Liangwang Ruan",
+          "Jade Yang",
+          "Xianming Liu",
+          "Haoang Li",
+          "Xiaofan Li",
+          "Ping Luo",
+          "Yi Zou",
+          "Shuchang Zhou",
+          "Zijian Wang"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.36607",
+        "pdf_url": "https://arxiv.org/pdf/2612.36607",
+        "code_url": "https://github.com/Skywalker-yqz/Skydive-Neo",
+        "code_source": "paper"
+      },
+      "2612.36347": {
+        "title": "ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set",
+        "authors": [
+          "Bilal Emir Uçar",
+          "Mert Sefa Yavuz",
+          "Nur Hazal Çufalcı",
+          "Büşra Hadimlioğlu",
+          "Yavuz Kömeçoğlu"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.36347",
+        "pdf_url": "https://arxiv.org/pdf/2612.36347",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-23T05:25:03+00:00"
+      },
+      "2612.36307": {
+        "title": "CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
+        "authors": [
+          "Yash Vyas"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.36307",
+        "pdf_url": "https://arxiv.org/pdf/2612.36307",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-23T05:25:05+00:00"
       }
     }
   }
