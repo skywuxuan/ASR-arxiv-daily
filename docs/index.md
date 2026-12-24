@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-24T05:29:41+00:00（UTC）
+> 最近成功抓取：2026-12-24T18:29:07+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,14 +18,14 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | 2026-12-23 | Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping | Amit Kumar Singh Yadav et al. | [2612.39586](https://arxiv.org/abs/2612.39586) | [PDF](https://arxiv.org/pdf/2612.39586) | — |
+| 2026-12-23 | 2026-12-23 | Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping | Amit Kumar Singh Yadav et al. | [2612.39586](https://arxiv.org/abs/2612.39586) | [PDF](https://arxiv.org/pdf/2612.39586) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-23 | 2026-12-23 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | NextDuplex Team et al. | [2612.39541](https://arxiv.org/abs/2612.39541) | [PDF](https://arxiv.org/pdf/2612.39541) | [论文链接](https://github.com/zhivita/NextDuplex) |
-| 2026-12-23 | 2026-12-23 | Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition | Jorge Saldivar et al. | [2612.39523](https://arxiv.org/abs/2612.39523) | [PDF](https://arxiv.org/pdf/2612.39523) | — |
+| 2026-12-23 | 2026-12-23 | Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition | Jorge Saldivar et al. | [2612.39523](https://arxiv.org/abs/2612.39523) | [PDF](https://arxiv.org/pdf/2612.39523) | [候选仓库](https://github.com/RowanSu/MultimodalAIHot-Hub) |
 | 2026-12-23 | 2026-12-23 | Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot | Zeyad Asayed et al. | [2612.38800](https://arxiv.org/abs/2612.38800) | [PDF](https://arxiv.org/pdf/2612.38800) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
-| 2026-12-23 | 2026-12-23 | End-to-end Streaming Speaker-Attributed ASR for Continuous Audio | Abhinav Jain et al. | [2612.38703](https://arxiv.org/abs/2612.38703) | [PDF](https://arxiv.org/pdf/2612.38703) | — |
+| 2026-12-23 | 2026-12-23 | End-to-end Streaming Speaker-Attributed ASR for Continuous Audio | Abhinav Jain et al. | [2612.38703](https://arxiv.org/abs/2612.38703) | [PDF](https://arxiv.org/pdf/2612.38703) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-23 | 2026-12-23 | Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition | Yuezhang Peng et al. | [2612.38649](https://arxiv.org/abs/2612.38649) | [PDF](https://arxiv.org/pdf/2612.38649) | [论文链接](https://github.com/QwenAudio/FunResearch) |
 | 2026-12-23 | 2026-12-23 | The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization | Xiaoxiao Miao et al. | [2612.38528](https://arxiv.org/abs/2612.38528) | [PDF](https://arxiv.org/pdf/2612.38528) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
-| 2026-12-22 | 2026-12-22 | Adapting Pretrained ASR Models for Brain-to-Text Decoding | Joseph T. Costello et al. | [2612.37829](https://arxiv.org/abs/2612.37829) | [PDF](https://arxiv.org/pdf/2612.37829) | — |
+| 2026-12-22 | 2026-12-22 | Adapting Pretrained ASR Models for Brain-to-Text Decoding | Joseph T. Costello et al. | [2612.37829](https://arxiv.org/abs/2612.37829) | [PDF](https://arxiv.org/pdf/2612.37829) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-22 | 2026-12-22 | TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking | Jing Peng et al. | [2612.37299](https://arxiv.org/abs/2612.37299) | [PDF](https://arxiv.org/pdf/2612.37299) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-22 | 2026-12-22 | An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR | Qiang Gao et al. | [2612.37259](https://arxiv.org/abs/2612.37259) | [PDF](https://arxiv.org/pdf/2612.37259) | [候选仓库](https://github.com/RowanSu/MultimodalAIHot-Hub) |
 | 2026-12-22 | 2026-12-22 | dots.scribe Technical Report | Yufeng Ma et al. | [2612.37240](https://arxiv.org/abs/2612.37240) | [PDF](https://arxiv.org/pdf/2612.37240) | [论文链接](https://github.com/studio-dots-ai/dots.scribe) |
