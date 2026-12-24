@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-23T18:49:48+00:00",
+  "last_fetched": "2026-12-24T05:29:41+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -7412,7 +7412,7 @@
         "code_checked_at": "2026-12-12T05:31:59+00:00"
       },
       "2612.15931": {
-        "title": "How to Train a Frontier LLM-based ASR Model",
+        "title": "A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model",
         "authors": [
           "Shiladitya Dutta",
           "Zakaria Aldeneh",
@@ -7422,7 +7422,7 @@
           "Tatiana Likhomanenko"
         ],
         "published": "2026-12-10",
-        "updated": "2026-12-10",
+        "updated": "2026-12-23",
         "url": "https://arxiv.org/abs/2612.15931",
         "pdf_url": "https://arxiv.org/pdf/2612.15931",
         "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
@@ -8203,6 +8203,155 @@
         "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
         "code_source": "github_search",
         "code_checked_at": "2026-12-23T18:49:55+00:00"
+      },
+      "2612.39586": {
+        "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+        "authors": [
+          "Amit Kumar Singh Yadav",
+          "Kratika Bhagtani",
+          "Robert Xu"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.39586",
+        "pdf_url": "https://arxiv.org/pdf/2612.39586",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-24T05:29:41+00:00"
+      },
+      "2612.39541": {
+        "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+        "authors": [
+          "NextDuplex Team",
+          "Zheqian Chen",
+          "Jiaqiang Hong",
+          "Zhicheng Huang",
+          "Xinghua Jiang",
+          "Yuanyang Jin",
+          "Dongsen Liu",
+          "Qing Sun",
+          "Sitao Tan",
+          "Chenye Wang",
+          "Zetian Wang",
+          "Xi Wu",
+          "Luyao Yin",
+          "Yue Yuan",
+          "Zheyu Zhang",
+          "Wangda Zhu"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.39541",
+        "pdf_url": "https://arxiv.org/pdf/2612.39541",
+        "code_url": "https://github.com/zhivita/NextDuplex",
+        "code_source": "paper"
+      },
+      "2612.39523": {
+        "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+        "authors": [
+          "Jorge Saldivar",
+          "Marvin Aguero",
+          "Luca Cernuzzi"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.39523",
+        "pdf_url": "https://arxiv.org/pdf/2612.39523",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-24T05:29:43+00:00"
+      },
+      "2612.38800": {
+        "title": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
+        "authors": [
+          "Zeyad Asayed",
+          "Hossam Elsafty",
+          "Farizeh Aldabbas",
+          "David Berghaus",
+          "Rafet Sifa"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.38800",
+        "pdf_url": "https://arxiv.org/pdf/2612.38800",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-24T05:29:45+00:00"
+      },
+      "2612.38703": {
+        "title": "End-to-end Streaming Speaker-Attributed ASR for Continuous Audio",
+        "authors": [
+          "Abhinav Jain",
+          "Soumyajit Mitra",
+          "Prabhat Pandey",
+          "Mohamed Rizwan Khan",
+          "K V Vijay Girish"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.38703",
+        "pdf_url": "https://arxiv.org/pdf/2612.38703",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-24T05:29:47+00:00"
+      },
+      "2612.38649": {
+        "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+        "authors": [
+          "Yuezhang Peng",
+          "Hao-Xiang Xu",
+          "Yuxin Liu",
+          "Yunchong Xiao",
+          "Jiajun He",
+          "Wupeng Wang",
+          "Peixin Chen",
+          "Zhifu Gao",
+          "Xie Chen",
+          "Xiangang Li"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.38649",
+        "pdf_url": "https://arxiv.org/pdf/2612.38649",
+        "code_url": "https://github.com/QwenAudio/FunResearch",
+        "code_source": "paper"
+      },
+      "2612.38528": {
+        "title": "The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization",
+        "authors": [
+          "Xiaoxiao Miao",
+          "Natalia Tomashenko",
+          "Xin Wang",
+          "Michele Panariello",
+          "Ridwan Arefeen",
+          "Sarina Meyer",
+          "Emmanuel Vincent",
+          "Nicholas Evans",
+          "Junichi Yamagishi",
+          "Massimiliano Todisco"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.38528",
+        "pdf_url": "https://arxiv.org/pdf/2612.38528",
+        "code_url": "https://github.com/liutaocode/TTS-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-24T05:29:50+00:00"
+      },
+      "2612.37829": {
+        "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+        "authors": [
+          "Joseph T. Costello",
+          "Prateeksunder C. Pinchi",
+          "Matthew S. Willsey"
+        ],
+        "published": "2026-12-22",
+        "updated": "2026-12-22",
+        "url": "https://arxiv.org/abs/2612.37829",
+        "pdf_url": "https://arxiv.org/pdf/2612.37829",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-24T05:29:52+00:00"
       }
     }
   }
