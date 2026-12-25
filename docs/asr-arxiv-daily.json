@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-24T18:29:07+00:00",
+  "last_fetched": "2026-12-25T18:30:58+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8352,6 +8352,89 @@
         "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
         "code_source": "github_search",
         "code_checked_at": "2026-12-24T18:29:13+00:00"
+      },
+      "2612.40614": {
+        "title": "RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction",
+        "authors": [
+          "Wang Xiang",
+          "Fei Su",
+          "Peijun Yang",
+          "Dong Liu",
+          "Guoqing Wang",
+          "Youde Liu",
+          "Hui Bu",
+          "Xiaoyi Qin",
+          "Ruyi Gan",
+          "Hao Wang",
+          "Ming Li"
+        ],
+        "published": "2026-12-24",
+        "updated": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.40614",
+        "pdf_url": "https://arxiv.org/pdf/2612.40614",
+        "code_url": "https://github.com/iszhanjiawei/video-to-audio-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-25T18:30:58+00:00"
+      },
+      "2612.40611": {
+        "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+        "authors": [
+          "Jinpeng Li",
+          "Wei-Qiang Zhang"
+        ],
+        "published": "2026-12-24",
+        "updated": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.40611",
+        "pdf_url": "https://arxiv.org/pdf/2612.40611",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-25T18:31:00+00:00"
+      },
+      "2612.40546": {
+        "title": "Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers",
+        "authors": [
+          "Aditi",
+          "Yeoreum Jung"
+        ],
+        "published": "2026-12-24",
+        "updated": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.40546",
+        "pdf_url": "https://arxiv.org/pdf/2612.40546",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-25T18:31:02+00:00"
+      },
+      "2612.40385": {
+        "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+        "authors": [
+          "Yang Chao",
+          "Han Wang",
+          "Patti Adank",
+          "Josef Schlittenlacher"
+        ],
+        "published": "2026-12-24",
+        "updated": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.40385",
+        "pdf_url": "https://arxiv.org/pdf/2612.40385",
+        "code_url": "https://github.com/YangCHAO-src/tts-voice-cloning-intelligibility",
+        "code_source": "paper"
+      },
+      "2612.39947": {
+        "title": "Domain Robust, Fast, And Compact Neural Language Models",
+        "authors": [
+          "Alexander Gerstenberger",
+          "Kazuki Irie",
+          "Pavel Golik",
+          "Eugen Beck",
+          "Hermann Ney"
+        ],
+        "published": "2026-12-23",
+        "updated": "2026-12-23",
+        "url": "https://arxiv.org/abs/2612.39947",
+        "pdf_url": "https://arxiv.org/pdf/2612.39947",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-25T18:31:04+00:00"
       }
     }
   }

@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-24T18:29:07+00:00（UTC）
+> 最近成功抓取：2026-12-25T18:30:58+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,6 +18,11 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | 2026-12-24 | RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction | Wang Xiang et al. | [2612.40614](https://arxiv.org/abs/2612.40614) | [PDF](https://arxiv.org/pdf/2612.40614) | [候选仓库](https://github.com/iszhanjiawei/video-to-audio-arxiv-daily) |
+| 2026-12-24 | 2026-12-24 | Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting | Jinpeng Li et al. | [2612.40611](https://arxiv.org/abs/2612.40611) | [PDF](https://arxiv.org/pdf/2612.40611) | — |
+| 2026-12-24 | 2026-12-24 | Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers | Aditi et al. | [2612.40546](https://arxiv.org/abs/2612.40546) | [PDF](https://arxiv.org/pdf/2612.40546) | — |
+| 2026-12-24 | 2026-12-24 | From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems | Yang Chao et al. | [2612.40385](https://arxiv.org/abs/2612.40385) | [PDF](https://arxiv.org/pdf/2612.40385) | [论文链接](https://github.com/YangCHAO-src/tts-voice-cloning-intelligibility) |
+| 2026-12-23 | 2026-12-23 | Domain Robust, Fast, And Compact Neural Language Models | Alexander Gerstenberger et al. | [2612.39947](https://arxiv.org/abs/2612.39947) | [PDF](https://arxiv.org/pdf/2612.39947) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-23 | 2026-12-23 | Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping | Amit Kumar Singh Yadav et al. | [2612.39586](https://arxiv.org/abs/2612.39586) | [PDF](https://arxiv.org/pdf/2612.39586) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-23 | 2026-12-23 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | NextDuplex Team et al. | [2612.39541](https://arxiv.org/abs/2612.39541) | [PDF](https://arxiv.org/pdf/2612.39541) | [论文链接](https://github.com/zhivita/NextDuplex) |
 | 2026-12-23 | 2026-12-23 | Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition | Jorge Saldivar et al. | [2612.39523](https://arxiv.org/abs/2612.39523) | [PDF](https://arxiv.org/pdf/2612.39523) | [候选仓库](https://github.com/RowanSu/MultimodalAIHot-Hub) |
