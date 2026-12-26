@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-25T18:30:58+00:00",
+  "last_fetched": "2026-12-26T05:12:48+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8386,9 +8386,9 @@
         "updated": "2026-12-24",
         "url": "https://arxiv.org/abs/2612.40611",
         "pdf_url": "https://arxiv.org/pdf/2612.40611",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-25T18:31:00+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-26T05:12:48+00:00"
       },
       "2612.40546": {
         "title": "Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers",
@@ -8400,9 +8400,9 @@
         "updated": "2026-12-24",
         "url": "https://arxiv.org/abs/2612.40546",
         "pdf_url": "https://arxiv.org/pdf/2612.40546",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-25T18:31:02+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-26T05:12:51+00:00"
       },
       "2612.40385": {
         "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
