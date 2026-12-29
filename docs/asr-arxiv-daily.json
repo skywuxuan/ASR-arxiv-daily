@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-28T22:09:43+00:00",
+  "last_fetched": "2026-12-29T06:32:56+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8135,7 +8135,7 @@
           "Kai Yu"
         ],
         "published": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-26",
         "url": "https://arxiv.org/abs/2612.37240",
         "pdf_url": "https://arxiv.org/pdf/2612.37240",
         "code_url": "https://github.com/studio-dots-ai/dots.scribe",
@@ -8145,30 +8145,30 @@
         "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
         "authors": [
           "Qize Yu",
+          "Zijian Wang",
           "Yue Chen",
           "Hongming Chen",
-          "Ziteng Cui",
-          "Minghua He",
-          "Haojun Zhang",
-          "Jiarui Lu",
           "Ji Xie",
-          "Yuran Wang",
-          "Wenxuan Song",
+          "Ziteng Cui",
+          "Jiarui Lu",
           "Yan Qin",
+          "Wenxuan Song",
+          "Haojun Zhang",
+          "Yuran Wang",
           "Jiarui Wang",
-          "Junbo Niu",
+          "Minghua He",
           "Liangwang Ruan",
           "Jade Yang",
+          "Lingrui Mei",
           "Xianming Liu",
           "Haoang Li",
           "Xiaofan Li",
-          "Ping Luo",
           "Yi Zou",
-          "Shuchang Zhou",
-          "Zijian Wang"
+          "Ping Luo",
+          "Shuchang Zhou"
         ],
         "published": "2026-12-22",
-        "updated": "2026-12-22",
+        "updated": "2026-12-27",
         "url": "https://arxiv.org/abs/2612.36607",
         "pdf_url": "https://arxiv.org/pdf/2612.36607",
         "code_url": "https://github.com/Skywalker-yqz/Skydive-Neo",
@@ -8435,6 +8435,104 @@
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
         "code_source": "github_search",
         "code_checked_at": "2026-12-25T18:31:04+00:00"
+      },
+      "2612.43485": {
+        "title": "Learning Progressive Frame Compression in Speech Encoders",
+        "authors": [
+          "Hosein Mohebbi",
+          "Grzegorz Chrupała",
+          "Willem Zuidema",
+          "Ivan Titov"
+        ],
+        "published": "2026-12-27",
+        "updated": "2026-12-27",
+        "url": "https://arxiv.org/abs/2612.43485",
+        "pdf_url": "https://arxiv.org/pdf/2612.43485",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:32:56+00:00"
+      },
+      "2612.42382": {
+        "title": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
+        "authors": [
+          "Charlotte Zhu",
+          "Ling Sun",
+          "Shuju Shi"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "url": "https://arxiv.org/abs/2612.42382",
+        "pdf_url": "https://arxiv.org/pdf/2612.42382",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:32:58+00:00"
+      },
+      "2612.41906": {
+        "title": "Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech",
+        "authors": [
+          "Osamu Take",
+          "Yosuke Kashiwagi",
+          "Hayato Futami",
+          "Alkis Koudounas",
+          "Emiru Tsunoo",
+          "Siddhant Arora",
+          "Shinji Watanabe"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "url": "https://arxiv.org/abs/2612.41906",
+        "pdf_url": "https://arxiv.org/pdf/2612.41906",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:33:00+00:00"
+      },
+      "2612.41905": {
+        "title": "Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR",
+        "authors": [
+          "Osamu Take",
+          "Yosuke Kashiwagi",
+          "Alkis Koudounas",
+          "Emiru Tsunoo",
+          "Sichen Jin",
+          "Shinji Watanabe"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "url": "https://arxiv.org/abs/2612.41905",
+        "pdf_url": "https://arxiv.org/pdf/2612.41905",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:33:03+00:00"
+      },
+      "2612.41603": {
+        "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+        "authors": [
+          "Ayush Vyas",
+          "Sagar Tamang"
+        ],
+        "published": "2026-12-25",
+        "updated": "2026-12-25",
+        "url": "https://arxiv.org/abs/2612.41603",
+        "pdf_url": "https://arxiv.org/pdf/2612.41603",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:33:05+00:00"
+      },
+      "2612.41478": {
+        "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+        "authors": [
+          "Hasini Jasthi",
+          "Chahat Raj",
+          "Anjishnu Mukherjee",
+          "Ziwei Zhu"
+        ],
+        "published": "2026-12-24",
+        "updated": "2026-12-24",
+        "url": "https://arxiv.org/abs/2612.41478",
+        "pdf_url": "https://arxiv.org/pdf/2612.41478",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T06:33:07+00:00"
       }
     }
   }

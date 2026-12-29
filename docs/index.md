@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-28T22:09:43+00:00（UTC）
+> 最近成功抓取：2026-12-29T06:32:56+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,6 +18,12 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | 2026-12-27 | Learning Progressive Frame Compression in Speech Encoders | Hosein Mohebbi et al. | [2612.43485](https://arxiv.org/abs/2612.43485) | [PDF](https://arxiv.org/pdf/2612.43485) | — |
+| 2026-12-25 | 2026-12-25 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | Charlotte Zhu et al. | [2612.42382](https://arxiv.org/abs/2612.42382) | [PDF](https://arxiv.org/pdf/2612.42382) | — |
+| 2026-12-25 | 2026-12-25 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | Osamu Take et al. | [2612.41906](https://arxiv.org/abs/2612.41906) | [PDF](https://arxiv.org/pdf/2612.41906) | — |
+| 2026-12-25 | 2026-12-25 | Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR | Osamu Take et al. | [2612.41905](https://arxiv.org/abs/2612.41905) | [PDF](https://arxiv.org/pdf/2612.41905) | — |
+| 2026-12-25 | 2026-12-25 | CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU | Ayush Vyas et al. | [2612.41603](https://arxiv.org/abs/2612.41603) | [PDF](https://arxiv.org/pdf/2612.41603) | — |
+| 2026-12-24 | 2026-12-24 | Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers | Hasini Jasthi et al. | [2612.41478](https://arxiv.org/abs/2612.41478) | [PDF](https://arxiv.org/pdf/2612.41478) | — |
 | 2026-12-24 | 2026-12-24 | RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction | Wang Xiang et al. | [2612.40614](https://arxiv.org/abs/2612.40614) | [PDF](https://arxiv.org/pdf/2612.40614) | [候选仓库](https://github.com/iszhanjiawei/video-to-audio-arxiv-daily) |
 | 2026-12-24 | 2026-12-24 | Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting | Jinpeng Li et al. | [2612.40611](https://arxiv.org/abs/2612.40611) | [PDF](https://arxiv.org/pdf/2612.40611) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-24 | 2026-12-24 | Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers | Aditi et al. | [2612.40546](https://arxiv.org/abs/2612.40546) | [PDF](https://arxiv.org/pdf/2612.40546) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
@@ -33,8 +39,8 @@ layout: default
 | 2026-12-22 | 2026-12-22 | Adapting Pretrained ASR Models for Brain-to-Text Decoding | Joseph T. Costello et al. | [2612.37829](https://arxiv.org/abs/2612.37829) | [PDF](https://arxiv.org/pdf/2612.37829) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-22 | 2026-12-22 | TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking | Jing Peng et al. | [2612.37299](https://arxiv.org/abs/2612.37299) | [PDF](https://arxiv.org/pdf/2612.37299) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-22 | 2026-12-22 | An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR | Qiang Gao et al. | [2612.37259](https://arxiv.org/abs/2612.37259) | [PDF](https://arxiv.org/pdf/2612.37259) | [候选仓库](https://github.com/RowanSu/MultimodalAIHot-Hub) |
-| 2026-12-22 | 2026-12-22 | dots.scribe Technical Report | Yufeng Ma et al. | [2612.37240](https://arxiv.org/abs/2612.37240) | [PDF](https://arxiv.org/pdf/2612.37240) | [论文链接](https://github.com/studio-dots-ai/dots.scribe) |
-| 2026-12-22 | 2026-12-22 | Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent | Qize Yu et al. | [2612.36607](https://arxiv.org/abs/2612.36607) | [PDF](https://arxiv.org/pdf/2612.36607) | [论文链接](https://github.com/Skywalker-yqz/Skydive-Neo) |
+| 2026-12-22 | 2026-12-26 | dots.scribe Technical Report | Yufeng Ma et al. | [2612.37240](https://arxiv.org/abs/2612.37240) | [PDF](https://arxiv.org/pdf/2612.37240) | [论文链接](https://github.com/studio-dots-ai/dots.scribe) |
+| 2026-12-22 | 2026-12-27 | Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent | Qize Yu et al. | [2612.36607](https://arxiv.org/abs/2612.36607) | [PDF](https://arxiv.org/pdf/2612.36607) | [论文链接](https://github.com/Skywalker-yqz/Skydive-Neo) |
 | 2026-12-22 | 2026-12-22 | ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set | Bilal Emir Uçar et al. | [2612.36347](https://arxiv.org/abs/2612.36347) | [PDF](https://arxiv.org/pdf/2612.36347) | [候选仓库](https://github.com/ThinkVoiceAI/ThinkVoice-Santral) |
 | 2026-12-22 | 2026-12-22 | CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing | Yash Vyas | [2612.36307](https://arxiv.org/abs/2612.36307) | [PDF](https://arxiv.org/pdf/2612.36307) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-20 | 2026-12-20 | RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing | Waris Quamer et al. | [2612.33701](https://arxiv.org/abs/2612.33701) | [PDF](https://arxiv.org/pdf/2612.33701) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
