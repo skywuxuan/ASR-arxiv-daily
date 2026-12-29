@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-29T06:32:56+00:00（UTC）
+> 最近成功抓取：2026-12-29T19:44:59+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,12 +18,16 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-27 | 2026-12-27 | Learning Progressive Frame Compression in Speech Encoders | Hosein Mohebbi et al. | [2612.43485](https://arxiv.org/abs/2612.43485) | [PDF](https://arxiv.org/pdf/2612.43485) | — |
-| 2026-12-25 | 2026-12-25 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | Charlotte Zhu et al. | [2612.42382](https://arxiv.org/abs/2612.42382) | [PDF](https://arxiv.org/pdf/2612.42382) | — |
-| 2026-12-25 | 2026-12-25 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | Osamu Take et al. | [2612.41906](https://arxiv.org/abs/2612.41906) | [PDF](https://arxiv.org/pdf/2612.41906) | — |
-| 2026-12-25 | 2026-12-25 | Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR | Osamu Take et al. | [2612.41905](https://arxiv.org/abs/2612.41905) | [PDF](https://arxiv.org/pdf/2612.41905) | — |
-| 2026-12-25 | 2026-12-25 | CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU | Ayush Vyas et al. | [2612.41603](https://arxiv.org/abs/2612.41603) | [PDF](https://arxiv.org/pdf/2612.41603) | — |
-| 2026-12-24 | 2026-12-24 | Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers | Hasini Jasthi et al. | [2612.41478](https://arxiv.org/abs/2612.41478) | [PDF](https://arxiv.org/pdf/2612.41478) | — |
+| 2026-12-28 | 2026-12-28 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | Anupam Purwar et al. | [2612.45150](https://arxiv.org/abs/2612.45150) | [PDF](https://arxiv.org/pdf/2612.45150) | — |
+| 2026-12-28 | 2026-12-28 | REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers | Xinbei Li et al. | [2612.44976](https://arxiv.org/abs/2612.44976) | [PDF](https://arxiv.org/pdf/2612.44976) | — |
+| 2026-12-28 | 2026-12-28 | Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations | Taishi Yamaoka et al. | [2612.44355](https://arxiv.org/abs/2612.44355) | [PDF](https://arxiv.org/pdf/2612.44355) | — |
+| 2026-12-28 | 2026-12-28 | Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation | Pengyu Wang et al. | [2612.44178](https://arxiv.org/abs/2612.44178) | [PDF](https://arxiv.org/pdf/2612.44178) | — |
+| 2026-12-27 | 2026-12-27 | Learning Progressive Frame Compression in Speech Encoders | Hosein Mohebbi et al. | [2612.43485](https://arxiv.org/abs/2612.43485) | [PDF](https://arxiv.org/pdf/2612.43485) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-25 | 2026-12-25 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | Charlotte Zhu et al. | [2612.42382](https://arxiv.org/abs/2612.42382) | [PDF](https://arxiv.org/pdf/2612.42382) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-25 | 2026-12-25 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | Osamu Take et al. | [2612.41906](https://arxiv.org/abs/2612.41906) | [PDF](https://arxiv.org/pdf/2612.41906) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-25 | 2026-12-25 | Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR | Osamu Take et al. | [2612.41905](https://arxiv.org/abs/2612.41905) | [PDF](https://arxiv.org/pdf/2612.41905) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-25 | 2026-12-25 | CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU | Ayush Vyas et al. | [2612.41603](https://arxiv.org/abs/2612.41603) | [PDF](https://arxiv.org/pdf/2612.41603) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-24 | 2026-12-24 | Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers | Hasini Jasthi et al. | [2612.41478](https://arxiv.org/abs/2612.41478) | [PDF](https://arxiv.org/pdf/2612.41478) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-24 | 2026-12-24 | RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction | Wang Xiang et al. | [2612.40614](https://arxiv.org/abs/2612.40614) | [PDF](https://arxiv.org/pdf/2612.40614) | [候选仓库](https://github.com/iszhanjiawei/video-to-audio-arxiv-daily) |
 | 2026-12-24 | 2026-12-24 | Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting | Jinpeng Li et al. | [2612.40611](https://arxiv.org/abs/2612.40611) | [PDF](https://arxiv.org/pdf/2612.40611) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-24 | 2026-12-24 | Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers | Aditi et al. | [2612.40546](https://arxiv.org/abs/2612.40546) | [PDF](https://arxiv.org/pdf/2612.40546) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |

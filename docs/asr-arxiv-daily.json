@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-29T06:32:56+00:00",
+  "last_fetched": "2026-12-29T19:44:59+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8448,9 +8448,9 @@
         "updated": "2026-12-27",
         "url": "https://arxiv.org/abs/2612.43485",
         "pdf_url": "https://arxiv.org/pdf/2612.43485",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T06:32:56+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:08+00:00"
       },
       "2612.42382": {
         "title": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
@@ -8463,9 +8463,9 @@
         "updated": "2026-12-25",
         "url": "https://arxiv.org/abs/2612.42382",
         "pdf_url": "https://arxiv.org/pdf/2612.42382",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T06:32:58+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:10+00:00"
       },
       "2612.41906": {
         "title": "Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech",
@@ -8482,9 +8482,9 @@
         "updated": "2026-12-25",
         "url": "https://arxiv.org/abs/2612.41906",
         "pdf_url": "https://arxiv.org/pdf/2612.41906",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T06:33:00+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:12+00:00"
       },
       "2612.41905": {
         "title": "Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR",
@@ -8500,9 +8500,9 @@
         "updated": "2026-12-25",
         "url": "https://arxiv.org/abs/2612.41905",
         "pdf_url": "https://arxiv.org/pdf/2612.41905",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T06:33:03+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:14+00:00"
       },
       "2612.41603": {
         "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
@@ -8514,9 +8514,9 @@
         "updated": "2026-12-25",
         "url": "https://arxiv.org/abs/2612.41603",
         "pdf_url": "https://arxiv.org/pdf/2612.41603",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T06:33:05+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:16+00:00"
       },
       "2612.41478": {
         "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
@@ -8530,9 +8530,74 @@
         "updated": "2026-12-24",
         "url": "https://arxiv.org/abs/2612.41478",
         "pdf_url": "https://arxiv.org/pdf/2612.41478",
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-29T19:45:19+00:00"
+      },
+      "2612.45150": {
+        "title": "When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition",
+        "authors": [
+          "Anupam Purwar",
+          "Mohit Srivastava",
+          "Debrup Paul",
+          "Pranav Wadhwa",
+          "Alok Kumar"
+        ],
+        "published": "2026-12-28",
+        "updated": "2026-12-28",
+        "url": "https://arxiv.org/abs/2612.45150",
+        "pdf_url": "https://arxiv.org/pdf/2612.45150",
         "code_url": null,
         "code_source": null,
-        "code_checked_at": "2026-12-29T06:33:07+00:00"
+        "code_checked_at": "2026-12-29T19:45:00+00:00"
+      },
+      "2612.44976": {
+        "title": "REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers",
+        "authors": [
+          "Xinbei Li",
+          "Yumiao Li",
+          "Yaoyuan Yan",
+          "Yue Qu",
+          "Haoyang Han",
+          "Yichen Bao",
+          "Haoxiang Jie"
+        ],
+        "published": "2026-12-28",
+        "updated": "2026-12-28",
+        "url": "https://arxiv.org/abs/2612.44976",
+        "pdf_url": "https://arxiv.org/pdf/2612.44976",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T19:45:02+00:00"
+      },
+      "2612.44355": {
+        "title": "Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations",
+        "authors": [
+          "Taishi Yamaoka",
+          "Jihun Choi"
+        ],
+        "published": "2026-12-28",
+        "updated": "2026-12-28",
+        "url": "https://arxiv.org/abs/2612.44355",
+        "pdf_url": "https://arxiv.org/pdf/2612.44355",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T19:45:04+00:00"
+      },
+      "2612.44178": {
+        "title": "Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation",
+        "authors": [
+          "Pengyu Wang",
+          "Bing Yang",
+          "Xiaofei Li"
+        ],
+        "published": "2026-12-28",
+        "updated": "2026-12-28",
+        "url": "https://arxiv.org/abs/2612.44178",
+        "pdf_url": "https://arxiv.org/pdf/2612.44178",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-29T19:45:06+00:00"
       }
     }
   }
