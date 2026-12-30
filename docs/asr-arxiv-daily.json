@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-29T19:44:59+00:00",
+  "last_fetched": "2026-12-30T19:13:42+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8037,7 +8037,7 @@
         "code_checked_at": "2026-12-22T18:57:26+00:00"
       },
       "2612.32383": {
-        "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+        "title": "AgenticDuplex: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
         "authors": [
           "Shoutao Guo",
           "Mengyu Bu",
@@ -8046,7 +8046,7 @@
           "Yang Feng"
         ],
         "published": "2026-12-19",
-        "updated": "2026-12-19",
+        "updated": "2026-12-29",
         "url": "https://arxiv.org/abs/2612.32383",
         "pdf_url": "https://arxiv.org/pdf/2612.32383",
         "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
@@ -8547,9 +8547,9 @@
         "updated": "2026-12-28",
         "url": "https://arxiv.org/abs/2612.45150",
         "pdf_url": "https://arxiv.org/pdf/2612.45150",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T19:45:00+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-30T19:13:45+00:00"
       },
       "2612.44976": {
         "title": "REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers",
@@ -8566,9 +8566,9 @@
         "updated": "2026-12-28",
         "url": "https://arxiv.org/abs/2612.44976",
         "pdf_url": "https://arxiv.org/pdf/2612.44976",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T19:45:02+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-30T19:13:47+00:00"
       },
       "2612.44355": {
         "title": "Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations",
@@ -8580,9 +8580,9 @@
         "updated": "2026-12-28",
         "url": "https://arxiv.org/abs/2612.44355",
         "pdf_url": "https://arxiv.org/pdf/2612.44355",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-29T19:45:04+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-30T19:13:49+00:00"
       },
       "2612.44178": {
         "title": "Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation",
@@ -8595,9 +8595,37 @@
         "updated": "2026-12-28",
         "url": "https://arxiv.org/abs/2612.44178",
         "pdf_url": "https://arxiv.org/pdf/2612.44178",
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-30T19:13:51+00:00"
+      },
+      "2612.46818": {
+        "title": "Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech",
+        "authors": [
+          "Robert Flynn",
+          "Wing-Zin Leung",
+          "Heidi Christensen",
+          "Anton Ragni"
+        ],
+        "published": "2026-12-29",
+        "updated": "2026-12-29",
+        "url": "https://arxiv.org/abs/2612.46818",
+        "pdf_url": "https://arxiv.org/pdf/2612.46818",
         "code_url": null,
         "code_source": null,
-        "code_checked_at": "2026-12-29T19:45:06+00:00"
+        "code_checked_at": "2026-12-30T19:13:43+00:00"
+      },
+      "2612.46020": {
+        "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+        "authors": [
+          "Mikaël A. Mousse"
+        ],
+        "published": "2026-12-29",
+        "updated": "2026-12-29",
+        "url": "https://arxiv.org/abs/2612.46020",
+        "pdf_url": "https://arxiv.org/pdf/2612.46020",
+        "code_url": "https://github.com/mikaelmousse/tonic-fongbe-gpu",
+        "code_source": "paper"
       }
     }
   }

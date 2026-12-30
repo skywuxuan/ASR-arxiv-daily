@@ -8,7 +8,7 @@ layout: default
 
 [使用与部署说明](./README.html#usage)
 
-> 最近成功抓取：2026-12-29T19:44:59+00:00（UTC）
+> 最近成功抓取：2026-12-30T19:13:42+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -18,10 +18,12 @@ layout: default
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-28 | 2026-12-28 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | Anupam Purwar et al. | [2612.45150](https://arxiv.org/abs/2612.45150) | [PDF](https://arxiv.org/pdf/2612.45150) | — |
-| 2026-12-28 | 2026-12-28 | REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers | Xinbei Li et al. | [2612.44976](https://arxiv.org/abs/2612.44976) | [PDF](https://arxiv.org/pdf/2612.44976) | — |
-| 2026-12-28 | 2026-12-28 | Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations | Taishi Yamaoka et al. | [2612.44355](https://arxiv.org/abs/2612.44355) | [PDF](https://arxiv.org/pdf/2612.44355) | — |
-| 2026-12-28 | 2026-12-28 | Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation | Pengyu Wang et al. | [2612.44178](https://arxiv.org/abs/2612.44178) | [PDF](https://arxiv.org/pdf/2612.44178) | — |
+| 2026-12-29 | 2026-12-29 | Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech | Robert Flynn et al. | [2612.46818](https://arxiv.org/abs/2612.46818) | [PDF](https://arxiv.org/pdf/2612.46818) | — |
+| 2026-12-29 | 2026-12-29 | ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition | Mikaël A. Mousse | [2612.46020](https://arxiv.org/abs/2612.46020) | [PDF](https://arxiv.org/pdf/2612.46020) | [论文链接](https://github.com/mikaelmousse/tonic-fongbe-gpu) |
+| 2026-12-28 | 2026-12-28 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | Anupam Purwar et al. | [2612.45150](https://arxiv.org/abs/2612.45150) | [PDF](https://arxiv.org/pdf/2612.45150) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-28 | 2026-12-28 | REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers | Xinbei Li et al. | [2612.44976](https://arxiv.org/abs/2612.44976) | [PDF](https://arxiv.org/pdf/2612.44976) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-28 | 2026-12-28 | Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations | Taishi Yamaoka et al. | [2612.44355](https://arxiv.org/abs/2612.44355) | [PDF](https://arxiv.org/pdf/2612.44355) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-28 | 2026-12-28 | Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation | Pengyu Wang et al. | [2612.44178](https://arxiv.org/abs/2612.44178) | [PDF](https://arxiv.org/pdf/2612.44178) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-27 | 2026-12-27 | Learning Progressive Frame Compression in Speech Encoders | Hosein Mohebbi et al. | [2612.43485](https://arxiv.org/abs/2612.43485) | [PDF](https://arxiv.org/pdf/2612.43485) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-25 | 2026-12-25 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | Charlotte Zhu et al. | [2612.42382](https://arxiv.org/abs/2612.42382) | [PDF](https://arxiv.org/pdf/2612.42382) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-25 | 2026-12-25 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | Osamu Take et al. | [2612.41906](https://arxiv.org/abs/2612.41906) | [PDF](https://arxiv.org/pdf/2612.41906) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
@@ -48,7 +50,7 @@ layout: default
 | 2026-12-22 | 2026-12-22 | ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set | Bilal Emir Uçar et al. | [2612.36347](https://arxiv.org/abs/2612.36347) | [PDF](https://arxiv.org/pdf/2612.36347) | [候选仓库](https://github.com/ThinkVoiceAI/ThinkVoice-Santral) |
 | 2026-12-22 | 2026-12-22 | CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing | Yash Vyas | [2612.36307](https://arxiv.org/abs/2612.36307) | [PDF](https://arxiv.org/pdf/2612.36307) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-20 | 2026-12-20 | RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing | Waris Quamer et al. | [2612.33701](https://arxiv.org/abs/2612.33701) | [PDF](https://arxiv.org/pdf/2612.33701) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
-| 2026-12-19 | 2026-12-19 | LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework | Shoutao Guo et al. | [2612.32383](https://arxiv.org/abs/2612.32383) | [PDF](https://arxiv.org/pdf/2612.32383) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
+| 2026-12-19 | 2026-12-29 | AgenticDuplex: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework | Shoutao Guo et al. | [2612.32383](https://arxiv.org/abs/2612.32383) | [PDF](https://arxiv.org/pdf/2612.32383) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-19 | 2026-12-19 | Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French | Papa Séga Wade | [2612.32234](https://arxiv.org/abs/2612.32234) | [PDF](https://arxiv.org/pdf/2612.32234) | [候选仓库](https://github.com/liutaocode/TTS-arxiv-daily) |
 | 2026-12-18 | 2026-12-18 | NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks | Ridlo Abelian | [2612.31735](https://arxiv.org/abs/2612.31735) | [PDF](https://arxiv.org/pdf/2612.31735) | [候选仓库](https://github.com/iszhanjiawei/TTS_arxiv_daily) |
 | 2026-12-18 | 2026-12-22 | Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation | Haoyuan Yang et al. | [2612.30247](https://arxiv.org/abs/2612.30247) | [PDF](https://arxiv.org/pdf/2612.30247) | [候选仓库](https://github.com/iszhanjiawei/TTS_arxiv_daily) |
