@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-30T19:13:42+00:00",
+  "last_fetched": "2026-12-31T19:39:33+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8611,9 +8611,9 @@
         "updated": "2026-12-29",
         "url": "https://arxiv.org/abs/2612.46818",
         "pdf_url": "https://arxiv.org/pdf/2612.46818",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-30T19:13:43+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-31T19:39:37+00:00"
       },
       "2612.46020": {
         "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
@@ -8626,6 +8626,56 @@
         "pdf_url": "https://arxiv.org/pdf/2612.46020",
         "code_url": "https://github.com/mikaelmousse/tonic-fongbe-gpu",
         "code_source": "paper"
+      },
+      "2612.48071": {
+        "title": "Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR",
+        "authors": [
+          "Yifan Li",
+          "Qiang Li",
+          "Jianguo Wei",
+          "Wenhuan Lu",
+          "Xianghu Yue"
+        ],
+        "published": "2026-12-30",
+        "updated": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.48071",
+        "pdf_url": "https://arxiv.org/pdf/2612.48071",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2026-12-31T19:39:33+00:00"
+      },
+      "2612.47781": {
+        "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+        "authors": [
+          "Yilin Chen",
+          "Mingan Lin",
+          "Xiaoyi Wang",
+          "Kaiquan Chen",
+          "Yue Ma",
+          "Moyang Qin",
+          "Jianyong Wang",
+          "Guannan Ma",
+          "Zili Huang",
+          "Jia Fu",
+          "Hailei Yan",
+          "Tianyu Qi",
+          "Wenze Zhang",
+          "Zeao Tu",
+          "Fan Yang",
+          "Lu Fan",
+          "Zenan Zhou",
+          "Xu Yang",
+          "Xiao Le",
+          "Youzheng Wu",
+          "Xiaodong He"
+        ],
+        "published": "2026-12-30",
+        "updated": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.47781",
+        "pdf_url": "https://arxiv.org/pdf/2612.47781",
+        "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
+        "code_source": "github_search",
+        "code_checked_at": "2026-12-31T19:39:35+00:00"
       }
     }
   }
