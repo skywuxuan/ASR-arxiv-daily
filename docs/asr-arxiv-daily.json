@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-31T19:39:33+00:00",
+  "last_fetched": "2027-01-01T05:59:03+00:00",
   "topics": {
     "ASR": {
       "2609.18748": {
@@ -8640,9 +8640,9 @@
         "updated": "2026-12-30",
         "url": "https://arxiv.org/abs/2612.48071",
         "pdf_url": "https://arxiv.org/pdf/2612.48071",
-        "code_url": null,
-        "code_source": null,
-        "code_checked_at": "2026-12-31T19:39:33+00:00"
+        "code_url": "https://github.com/skywuxuan/ASR-arxiv-daily",
+        "code_source": "github_search",
+        "code_checked_at": "2027-01-01T05:59:08+00:00"
       },
       "2612.47781": {
         "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
@@ -8676,6 +8676,36 @@
         "code_url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
         "code_source": "github_search",
         "code_checked_at": "2026-12-31T19:39:35+00:00"
+      },
+      "2612.50550": {
+        "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+        "authors": [
+          "Tseng-Jen Li",
+          "Tian-Sheuan Chang"
+        ],
+        "published": "2026-12-31",
+        "updated": "2026-12-31",
+        "url": "https://arxiv.org/abs/2612.50550",
+        "pdf_url": "https://arxiv.org/pdf/2612.50550",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2027-01-01T05:59:03+00:00"
+      },
+      "2612.49410": {
+        "title": "Robust Streaming ASR with Decoupled Separation and Recognition",
+        "authors": [
+          "Yufeng Yang",
+          "Cheng Yu",
+          "Vahid Ahmadi Kalkhorani",
+          "DeLiang Wang"
+        ],
+        "published": "2026-12-30",
+        "updated": "2026-12-30",
+        "url": "https://arxiv.org/abs/2612.49410",
+        "pdf_url": "https://arxiv.org/pdf/2612.49410",
+        "code_url": null,
+        "code_source": null,
+        "code_checked_at": "2027-01-01T05:59:05+00:00"
       }
     }
   }

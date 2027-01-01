@@ -4,7 +4,7 @@
 
 [使用与部署说明](./docs/README.md#usage)
 
-> 最近成功抓取：2026-12-31T19:39:33+00:00（UTC）
+> 最近成功抓取：2027-01-01T05:59:03+00:00（UTC）
 
 每 12 小时检索一次，按首次提交日期倒序排列，历史论文会持续保留。
 
@@ -14,7 +14,9 @@
 
 | 首次提交 | 更新日期 | 标题 | 作者 | arXiv | PDF | 代码 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-30 | 2026-12-30 | Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR | Yifan Li et al. | [2612.48071](https://arxiv.org/abs/2612.48071) | [PDF](https://arxiv.org/pdf/2612.48071) | — |
+| 2026-12-31 | 2026-12-31 | A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling | Tseng-Jen Li et al. | [2612.50550](https://arxiv.org/abs/2612.50550) | [PDF](https://arxiv.org/pdf/2612.50550) | — |
+| 2026-12-30 | 2026-12-30 | Robust Streaming ASR with Decoupled Separation and Recognition | Yufeng Yang et al. | [2612.49410](https://arxiv.org/abs/2612.49410) | [PDF](https://arxiv.org/pdf/2612.49410) | — |
+| 2026-12-30 | 2026-12-30 | Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR | Yifan Li et al. | [2612.48071](https://arxiv.org/abs/2612.48071) | [PDF](https://arxiv.org/pdf/2612.48071) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-30 | 2026-12-30 | T-Audio: An Audio Large Language Model with Enhanced Tool Use | Yilin Chen et al. | [2612.47781](https://arxiv.org/abs/2612.47781) | [PDF](https://arxiv.org/pdf/2612.47781) | [候选仓库](https://github.com/Tavish9/awesome-daily-AI-arxiv) |
 | 2026-12-29 | 2026-12-29 | Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech | Robert Flynn et al. | [2612.46818](https://arxiv.org/abs/2612.46818) | [PDF](https://arxiv.org/pdf/2612.46818) | [候选仓库](https://github.com/skywuxuan/ASR-arxiv-daily) |
 | 2026-12-29 | 2026-12-29 | ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition | Mikaël A. Mousse | [2612.46020](https://arxiv.org/abs/2612.46020) | [PDF](https://arxiv.org/pdf/2612.46020) | [论文链接](https://github.com/mikaelmousse/tonic-fongbe-gpu) |
